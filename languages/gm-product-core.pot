@@ -1,0 +1,5712 @@
+# Copyright (C) 2026 Professional Industrial Product Management Contributors
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Professional Industrial Product Management 1.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/your-org/professional-industrial-product-manager/issues\n"
+"POT-Creation-Date: 2026-12-25T02:20:23+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: tools/make-pot.php\n"
+"X-Domain: gm-product-core\n"
+#: src/Homepage/HomepageValidator.php:306
+msgid "%1$s #%2$d no longer exists and will be skipped."
+msgstr ""
+
+#: src/Inquiry/Email/EmailDispatcher.php:69
+msgid "%1$s email queued for %2$s"
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:401
+msgid "%1$s must be %2$d characters or fewer."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:193
+msgid "%1$s · submitted via %2$s"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:316
+msgid "%1$s “%2$s” is not published and will be skipped."
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:129
+msgid "%1$s → %2$s：%3$s"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:90
+msgid "%1$s: Product Group #%2$d no longer exists."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:259
+msgid "%1$s: product #%2$d no longer exists and will be skipped."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:360
+#: templates/archive-gm_product.php:91
+msgid "%d products"
+msgstr ""
+
+#: templates/product-types.php:52
+msgid "%d products →"
+msgstr ""
+
+#: src/Content/PostTypes.php:166
+msgid "%s Archives"
+msgstr ""
+
+#: src/Content/PostTypes.php:167
+msgid "%s Attributes"
+msgstr ""
+
+#: templates/single-gm_application.php:49
+msgid "%s Battery Solutions"
+msgstr ""
+
+#: templates/single-gm_service.php:49
+msgid "%s Solutions"
+msgstr ""
+
+#: src/Content/PostTypes.php:107
+msgid "%s content."
+msgstr ""
+
+#: src/Content/Taxonomies.php:55
+msgid "%s for navigation and archives."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:388
+msgid "%s is not a valid email address."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:138
+#: src/Inquiry/Services/SubmissionService.php:347
+#: src/Inquiry/Services/SubmissionService.php:359
+#: src/Inquiry/Services/SubmissionService.php:407
+msgid "%s is required."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:99
+msgid "%s: At most 4 products can be selected."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:112
+msgid "%s: At most 8 items can be selected."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:51
+msgid "%s: Main Heading is required."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:84
+msgid "%s: Product Group is required."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:120
+msgid "%s: Section Heading is required."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:347
+msgid "%s: the selected attachment is not a valid image."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:247
+msgid "%s: this Product Group is inactive and will be hidden on the frontend."
+msgstr ""
+
+#: src/Admin/Product/ProductListEnhancer.php:182
+msgid "(Copy)"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:462
+#: src/Admin/Product/ProductMetaBoxes.php:447
+msgid "(draft)"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:180
+msgid "(inactive)"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:395
+msgid "+ Add datasheet (PDF)"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:313
+msgid "+ Add feature"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:387
+msgid "+ Add item"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:310
+msgid "+ Add type"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:341
+msgid "+ Add voltage"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:294
+msgid "+ New group"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:152
+msgid "1 only"
+msgstr ""
+
+#: templates/admin/homepage/page.php:27
+msgid "1. Hero Banners"
+msgstr ""
+
+#: templates/admin/homepage/page.php:63
+msgid "10. Other Control"
+msgstr ""
+
+#: templates/admin/homepage/page.php:31
+msgid "2. Advantages"
+msgstr ""
+
+#: templates/admin/homepage/page.php:35
+msgid "3. Products"
+msgstr ""
+
+#: templates/admin/homepage/page.php:39
+msgid "4. Applications"
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:43
+msgid "4:3<br>1200 × 900"
+msgstr ""
+
+#: templates/admin/homepage/page.php:43
+msgid "5. Customization"
+msgstr ""
+
+#: templates/admin/homepage/page.php:47
+msgid "6. Factory"
+msgstr ""
+
+#: templates/admin/homepage/page.php:51
+msgid "7. Certifications"
+msgstr ""
+
+#: templates/admin/homepage/page.php:55
+msgid "8. CTA & Footer"
+msgstr ""
+
+#: templates/admin/homepage/page.php:59
+msgid "9. SEO Settings"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:128
+msgid "A Product Type decides which specification rows a product has. It is not a category — categories live in Product Groups."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:137
+msgid "A lightweight addition/subtraction question helps block basic spam bots without a third-party service."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:149
+msgid "A successful submission pushes a browser dataLayer event named gm_inquiry_submitted with inquiry_reference, form_id, product_type and click IDs."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:182
+msgid "A type named “%s” already exists."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:282
+msgid "A visitor profile exists, but no consent-permitted events were recorded before this submission."
+msgstr ""
+
+#: templates/single-gm_certificate.php:46
+msgid "About This Certification"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:214
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:371
+msgid "Action"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:339
+#: templates/admin/homepage/parts/product-group.php:112
+#: templates/admin/homepage/tabs/applications.php:67
+#: templates/admin/homepage/tabs/certifications.php:68
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:375
+msgid "Activate"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:385
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:89
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:135
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:390
+#: src/Admin/ProductGroup/ProductGroupPage.php:373
+#: src/Admin/ProductGroup/ProductGroupPage.php:452
+#: src/Admin/ProductType/ProductTypePage.php:358
+#: src/Admin/ProductType/ProductTypePage.php:572
+msgid "Active"
+msgstr ""
+
+#: src/Inquiry/Admin/InquiryAssets.php:63
+#: src/Inquiry/Admin/Pages/BuilderPage.php:221
+msgid "Add Field"
+msgstr ""
+
+#: src/Content/PostTypes.php:157
+msgid "Add New"
+msgstr ""
+
+#: src/Content/PostTypes.php:158
+#: src/Content/Taxonomies.php:99
+msgid "Add New %s"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:345
+msgid "Add Note"
+msgstr ""
+
+#: templates/admin/homepage/page.php:224
+msgid "Add Selected"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:98
+msgid "Add at least one field before publishing this form."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:342
+msgid "Add note"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:176
+#: src/Inquiry/Email/EmailDispatcher.php:70
+msgid "Admin"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:105
+msgid "Admin Notification"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:146
+msgid "Administrators receive all capabilities. Assign them to custom roles as needed; every backend action re-checks the capability and a nonce."
+msgstr ""
+
+#: templates/admin/homepage/tabs/advantages.php:44
+#: templates/admin/homepage/tabs/advantages.php:55
+msgid "Advantage"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:67
+msgid "Advantage %d: Title is required."
+msgstr ""
+
+#: templates/admin/homepage/tabs/advantages.php:33
+msgid "Advantage Items"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:175
+msgid "After Submit"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:175
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:183
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:244
+msgid "All"
+msgstr ""
+
+#: src/Content/PostTypes.php:156
+#: src/Content/Taxonomies.php:98
+msgid "All %s"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:262
+msgid "All Countries"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:142
+#: src/Admin/Product/ProductListEnhancer.php:67
+msgid "All Product Groups"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:155
+#: src/Admin/Product/ProductListEnhancer.php:79
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:253
+msgid "All Product Types"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:166
+msgid "All statuses"
+msgstr ""
+
+#: templates/admin/homepage/page.php:151
+msgid "All tabs are saved together · Last saved:"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:538
+#: src/Admin/Product/ProductMetaBoxes.php:473
+msgid "Allow search engines to index"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:167
+#: src/Admin/ProductGroup/ProductGroupPage.php:562
+msgid "Allow search engines to index this group archive"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:535
+msgid "Allow search engines to index this page"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:476
+msgid "Also matched automatically"
+msgstr ""
+
+#: templates/parts/content/single.php:98
+msgid "Answer"
+msgstr ""
+
+#: src/Integrations/Elementor/DynamicTags/ProductFieldTag.php:78
+msgid "Append unit"
+msgstr ""
+
+#: templates/single-gm_certificate.php:89
+msgid "Applicable Products"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:290
+#: src/Relations/RelationTypes.php:68
+#: templates/admin/homepage/tabs/applications.php:65
+msgid "Application"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:139
+msgid "Application List Page"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:288
+msgid "Application icon"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:413
+#: src/Admin/Settings/UrlSettingsPage.php:107
+#: src/Homepage/HomepageValidator.php:107
+#: src/SEO/Schema.php:365
+#: templates/parts/product/relations.php:67
+#: templates/single-gm_application.php:22
+#: templates/single-gm_product.php:74
+#: templates/single-gm_product.php:267
+msgid "Applications"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:27
+msgid "Applications Page"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:288
+msgid "Applications are shown as icon + name."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:154
+msgid "Applications section"
+msgstr ""
+
+#: templates/parts/content/single.php:120
+msgid "Applies to these products"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:64
+msgid "Archive Banner<br>1920 × 640"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:386
+msgid "Archived"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:265
+msgid "Assignee"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:104
+msgid "Assignee updated."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:34
+msgid "At least one enabled Hero banner is required."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:624
+msgid "At least one field is required."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:157
+msgid "At most 4 products can be selected for one tab."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:38
+msgid "At most 6 Hero banners can be enabled."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:158
+msgid "At most 8 items can be selected."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:295
+msgid "Attribution (Google Ads / UTM)"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:167
+msgid "Authentication"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:157
+msgid "Available Variables"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:138
+msgid "Award"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:118
+msgid "BCC"
+msgstr ""
+
+#: src/Content/Taxonomies.php:106
+msgid "Back to %s"
+msgstr ""
+
+#: src/Inquiry/Admin/Preview.php:71
+msgid "Back to Form Builder"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:107
+msgid "Back to Forms"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:167
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:184
+msgid "Back to Inquiries"
+msgstr ""
+
+#: src/Homepage/HomepageRenderer.php:217
+msgid "Back to settings"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:246
+msgid "Backend inquiry link (admin email only)"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:137
+msgid "Badge Check"
+msgstr ""
+
+#: src/Homepage/HomepageRenderer.php:103
+msgid "Banner"
+msgstr ""
+
+#: templates/homepage/sections/hero.php:76
+msgid "Banner %d"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:75
+msgid "Banner Description"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:59
+msgid "Banner Image"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:40
+msgid "Banner Name"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:119
+msgid "Banner Text"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:71
+msgid "Banner Title"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:28
+msgid "Banner and intro text at the top of /application/."
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:20
+msgid "Banner and intro text at the top of /certificate/."
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:32
+msgid "Banner and intro text at the top of /faq/."
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:24
+msgid "Banner and intro text at the top of /service/."
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:40
+msgid "Banner images and intro text for the four archive pages."
+msgstr ""
+
+#: templates/admin/homepage/tabs/advantages.php:23
+msgid "Banner 下方四项核心工厂优势。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:45
+msgid "Banner 图："
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:168
+msgid "Base"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:108
+msgid "Battery"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:106
+msgid "Battery & Applications"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:27
+msgid "Battery Application Solutions"
+msgstr ""
+
+#: templates/archive-gm_application.php:16
+msgid "Battery Applications"
+msgstr ""
+
+#: templates/archive-gm_service.php:16
+msgid "Battery Customization Services"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:220
+msgid "Battery Factory for Wholesale & OEM Battery Solutions"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:445
+msgid "Battery Product"
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:764
+#: src/SEO/SEOContext.php:166
+msgid "Battery Product Types"
+msgstr ""
+
+#: templates/archive-gm_product.php:19
+msgid "Battery Products"
+msgstr ""
+
+#: templates/homepage/sections/products.php:27
+msgid "Battery product groups"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:471
+msgid "Best size: 1920 × 600 px (wide banner). Shown full width at the top of the group archive page."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:499
+msgid "Best size: 1920 × 600 px (wide banner). Shown full width at the top of the product type detail page. If empty, the list thumbnail is used instead."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:265
+msgid "Best size: 200 × 200 px (square). Shown in certificate cards."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:479
+msgid "Best size: 400 × 400 px (square). Used in the Product Types list and other card grids."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:266
+msgid "Best size: 800 × 1130 px (A4 portrait). Shown on the certificate detail page."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:348
+msgid "Best size: 800 × 800 px (square). Order is preserved; the first image is used as the gallery cover and as the card thumbnail."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:126
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:148
+msgid "Body Template"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:170
+msgid "Both"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:127
+msgid "Boxes"
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:106
+msgid "Brand"
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:109
+msgid "Brand name"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:89
+msgid "Briefcase"
+msgstr ""
+
+#: templates/archive-gm_product.php:95
+msgid "Browse by Product Type →"
+msgstr ""
+
+#: src/SEO/SEOContext.php:134
+msgid "Browse our %s batteries with technical specifications, datasheets and certifications."
+msgstr ""
+
+#: templates/archive-gm_product.php:20
+msgid "Browse our battery products by specification. Each product page lists its technical data, datasheets and certifications."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:166
+msgid "Build from supported field types."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:95
+msgid "Building"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:113
+msgid "Built-in banner when no CMP is detected"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:85
+msgid "Business & Service"
+msgstr ""
+
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:94
+msgid "Button + Popup"
+msgstr ""
+
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:103
+#: templates/admin/homepage/parts/banner.php:88
+#: templates/admin/homepage/parts/customization-item.php:66
+#: templates/admin/homepage/tabs/cta.php:47
+msgid "Button Text"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:92
+#: templates/admin/homepage/parts/customization-item.php:70
+#: templates/admin/homepage/tabs/cta.php:51
+msgid "Button URL"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:132
+msgid "CAPTCHA"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:114
+msgid "CC"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:650
+msgid "COMPLIANCE & QUALITY"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:177
+msgid "CTA: Button Text is required."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:181
+msgid "CTA: Button URL is required."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:173
+msgid "CTA: Heading is required."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:96
+msgid "Calendar"
+msgstr ""
+
+#: templates/admin/homepage/tabs/cta.php:23
+msgid "Call to Action"
+msgstr ""
+
+#: src/Inquiry/Email/EmailDispatcher.php:377
+msgid "Campaign"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:168
+#: templates/admin/homepage/page.php:173
+#: templates/admin/homepage/page.php:205
+#: templates/admin/homepage/page.php:223
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:318
+msgid "Cannot delete this group"
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:223
+msgid "Cannot save: %s"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:535
+#: src/Admin/Product/ProductMetaBoxes.php:470
+#: src/Admin/ProductGroup/ProductGroupPage.php:549
+#: src/Admin/ProductType/ProductTypePage.php:526
+msgid "Canonical URL"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:52
+#: templates/admin/homepage/tabs/seo.php:115
+msgid "Canonical URL Override"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:144
+msgid "Capabilities"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:89
+#: templates/admin/homepage/tabs/factory.php:100
+msgid "Capability"
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:54
+msgid "Category Label"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:295
+#: src/Relations/RelationTypes.php:61
+#: templates/parts/content/single.php:55
+msgid "Certificate"
+msgstr ""
+
+#: templates/single-gm_certificate.php:58
+msgid "Certificate Documents"
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:65
+msgid "Certificate Icon"
+msgstr ""
+
+#: templates/single-gm_certificate.php:61
+msgid "Certificate Image"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:147
+msgid "Certificate List Page"
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:66
+msgid "Certificate Name"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:267
+#: templates/single-gm_certificate.php:71
+msgid "Certificate PDF"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:265
+msgid "Certificate icon"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:266
+msgid "Certificate image"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:257
+msgid "Certificate number"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:412
+#: src/Admin/Settings/UrlSettingsPage.php:106
+#: templates/single-gm_product.php:70
+#: templates/single-gm_product.php:261
+msgid "Certificates"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:418
+msgid "Certificates and FAQs can also match automatically by Product Type; those are not stored here and cannot be removed."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:157
+msgid "Certificates section"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:107
+#: src/SEO/Schema.php:364
+#: templates/admin/homepage/tabs/certifications.php:28
+#: templates/admin/homepage/tabs/other.php:72
+#: templates/archive-gm_certificate.php:20
+#: templates/parts/product/relations.php:48
+#: templates/single-gm_certificate.php:22
+msgid "Certifications"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:19
+msgid "Certifications Page"
+msgstr ""
+
+#: templates/archive-gm_certificate.php:21
+msgid "Certifications and compliance documents that apply to our battery products."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:155
+msgid "Changing the Product Group will clear the selected products. Continue?"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:112
+msgid "Charging"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:98
+msgid "Chart"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:146
+msgid "Check"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:38
+msgid "Checkbox"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:130
+msgid "Chemistry"
+msgstr ""
+
+#: src/Homepage/HomepageAdminFields.php:231
+msgid "Choose Icon"
+msgstr ""
+
+#: src/Homepage/HomepageAdminFields.php:221
+msgid "Choose a built-in icon from the grid, or use a single character (e.g. ★ or ⚡) as a text icon. Unknown icon names fall back to the battery icon."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:131
+msgid "Choose a provider to auto-fill Host, Port and Encryption; choose Custom to edit them yourself."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:132
+msgid "Choose a starting point."
+msgstr ""
+
+#: templates/admin/homepage/page.php:181
+msgid "Choose an Icon"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:574
+msgid "Clear"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:345
+msgid "Clear all"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:182
+msgid "Clear saved password"
+msgstr ""
+
+#: templates/admin/homepage/page.php:204
+msgid "Click an icon to apply it to the current item."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:101
+msgid "Clock"
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:376
+#: templates/admin/homepage/page.php:182
+#: templates/admin/homepage/page.php:214
+msgid "Close"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:204
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:56
+msgid "Closed"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:32
+#: templates/admin/homepage/parts/customization-item.php:30
+#: templates/admin/homepage/parts/product-group.php:58
+msgid "Collapse"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:111
+msgid "Comma-separated. Leave empty to use the WordPress admin email."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:164
+msgid "Common: 587 STARTTLS; 465 SSL. Follow provider documentation."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:208
+#: src/Inquiry/Email/EmailDispatcher.php:352
+msgid "Company"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:136
+msgid "Company Name"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:238
+msgid "Company name"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:134
+msgid "Computer"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:123
+msgid "Configuration Preset"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:128
+msgid "Configure fields, validation and display behavior."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:135
+#: src/Inquiry/Email/MailSettings.php:142
+msgid "Configured"
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:159
+msgid "Conflict check"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:141
+msgid "Connection Status"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:287
+msgid "Connection test is available for SMTP only. Switch Mail Method to SMTP to test credentials."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:217
+msgid "Consent"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:101
+msgid "Consent Integration"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:195
+msgid "Consent Text"
+msgstr ""
+
+#: src/Inquiry/Email/EmailDispatcher.php:414
+msgid "Consent-permitted visitor journey"
+msgstr ""
+
+#: templates/parts/cta.php:25
+msgid "Contact Us"
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:119
+msgid "Contact link"
+msgstr ""
+
+#: templates/homepage/sections/cta.php:49
+msgid "Contact our Team"
+msgstr ""
+
+#: templates/parts/cta.php:24
+msgid "Contact our team to discuss product requirements and technical questions."
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:122
+msgid "Contact us button URL"
+msgstr ""
+
+#: src/Inquiry/Admin/InquiryAssets.php:62
+msgid "Copied"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:349
+msgid "Could not create the export file."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:380
+msgid "Could not create the sample file."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:425
+msgid "Could not read the uploaded file."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:300
+#: src/Inquiry/Services/FormService.php:39
+msgid "Country"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:130
+msgid "Country-level GeoIP only"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:170
+msgid "Create"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:165
+msgid "Create Custom Form"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:133
+msgid "Create Form"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:236
+msgid "Create a Product Type first."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:409
+msgid "Create a type"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:572
+msgid "Create group"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:232
+msgid "Create one sample of each content type so the frontend templates can be reviewed immediately. Existing samples are skipped, so it is safe to run again."
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:260
+msgid "Create sample content"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:614
+msgid "Create type"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:242
+msgid "Created: %1$d groups, %2$d products, %3$d certificates, %4$d applications, %5$d services, %6$d FAQs."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:149
+msgid "Creates a new Form ID and independent settings."
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:146
+msgid "Credit"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:206
+msgid "Currency"
+msgstr ""
+
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:71
+msgid "Current page association / standard form"
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:147
+msgid "Currently using the Block editor for this new item."
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:120
+msgid "Currently using the Block editor."
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:148
+msgid "Currently using the Classic editor for this new item."
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:121
+msgid "Currently using the Classic editor."
+msgstr ""
+
+#: src/Homepage/HomepageAdminFields.php:232
+msgid "Custom Character"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:75
+msgid "Custom Inquiry Form"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:48
+msgid "Custom SMTP"
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:51
+msgid "Custom battery pack assembly"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:177
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:297
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:206
+#: src/Inquiry/Email/EmailDispatcher.php:70
+#: src/Inquiry/Email/EmailDispatcher.php:350
+#: src/Inquiry/Email/EmailTemplateRenderer.php:173
+msgid "Customer"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:204
+msgid "Customer & Inquiry Details"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:136
+msgid "Customer Confirmation"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:94
+#: src/Inquiry/Services/FormService.php:124
+msgid "Customer Email"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:82
+#: src/Inquiry/Services/FormService.php:112
+msgid "Customer Name"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:237
+msgid "Customer email"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:236
+msgid "Customer name"
+msgstr ""
+
+#: src/SEO/Schema.php:366
+#: templates/single-gm_product.php:78
+#: templates/single-gm_service.php:22
+msgid "Customization"
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:27
+msgid "Customization Item"
+msgstr ""
+
+#: templates/single-gm_service.php:63
+msgid "Customization Options"
+msgstr ""
+
+#: templates/single-gm_product.php:273
+msgid "Customization Services"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:23
+msgid "Customization Services Page"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:130
+msgid "Customization item %d: Heading is required."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:141
+msgid "Customization item %d: Image"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:155
+msgid "Customization section"
+msgstr ""
+
+#: templates/parts/product/relations.php:83
+msgid "Customization services"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:127
+msgid "Daily Limit per Visitor"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:417
+msgid "Danger Zone"
+msgstr ""
+
+#: src/Relations/RelationTypes.php:89
+#: templates/single-gm_product.php:66
+#: templates/single-gm_product.php:233
+msgid "Datasheet"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:525
+msgid "Datasheet button"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:103
+#: templates/parts/product/relations.php:21
+msgid "Datasheets"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:302
+msgid "Date"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:190
+msgid "Date Range"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:375
+msgid "Deactivate"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:282
+#: src/Inquiry/Admin/Pages/FormsPage.php:175
+msgid "Default"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:104
+msgid "Default for new forms. Each form can override it in Form Builder."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:114
+msgid "Default inquiry form updated."
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:93
+msgid "Defaults to the Product Group name"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:396
+#: src/Inquiry/Admin/Pages/FormsPage.php:184
+#: templates/admin/homepage/parts/banner.php:33
+#: templates/admin/homepage/parts/customization-item.php:31
+#: templates/admin/homepage/parts/product-group.php:59
+#: templates/admin/homepage/parts/simple-item.php:31
+msgid "Delete"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:422
+msgid "Delete Inquiry"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:583
+msgid "Delete group"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:286
+msgid "Delete selected"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:280
+msgid "Delete the selected inquiries? This cannot be undone."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:184
+msgid "Delete this form? This cannot be undone."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:579
+msgid "Delete this group?"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:391
+msgid "Delete this group? This cannot be undone."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:419
+msgid "Delete this inquiry permanently? This cannot be undone."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:154
+#: src/Inquiry/Admin/InquiryAssets.php:59
+msgid "Delete this item? This cannot be undone."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:620
+msgid "Delete this type? Only possible when no product uses it."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:624
+msgid "Delete type"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:418
+msgid "Deleting an inquiry permanently removes the submission, its product snapshots, internal notes, and email history. This cannot be undone."
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:73
+msgid "Describe the factory / battery scene"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:485
+#: src/Admin/ProductType/ProductTypePage.php:541
+#: templates/admin/homepage/parts/customization-item.php:62
+#: templates/admin/homepage/parts/simple-item.php:45
+#: templates/admin/homepage/tabs/cta.php:43
+#: templates/admin/homepage/tabs/factory.php:66
+msgid "Description"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:58
+#: templates/admin/homepage/parts/banner.php:48
+msgid "Desktop Image"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:53
+msgid "Desktop<br>1920 × 720"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:212
+#: src/Inquiry/Email/EmailDispatcher.php:357
+msgid "Destination"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:260
+#: src/Inquiry/Services/FormService.php:196
+msgid "Destination Country"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:243
+msgid "Destination country"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:484
+msgid "Detail banner (wide)"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:157
+#: src/Inquiry/Admin/Pages/BuilderPage.php:265
+msgid "Details"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:108
+msgid "Detected automatically: CookieYes, Complianz, Cookiebot / CookieConsent, or a site event gm_inquiry_consent with detail {analytics:true}."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:259
+msgid "Diagnostics"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:183
+msgid "Disable"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:131
+msgid "Disable browser fingerprinting"
+msgstr ""
+
+#: src/Inquiry/Admin/InquiryAssets.php:60
+msgid "Disable this form? Published pages will stop accepting submissions."
+msgstr ""
+
+#: src/Homepage/HomepageAdminFields.php:141
+#: src/Inquiry/Admin/Pages/BuilderPage.php:162
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:170
+#: src/Inquiry/Admin/Pages/FormsPage.php:146
+#: src/Inquiry/Admin/Pages/SettingsPage.php:123
+#: src/Inquiry/Admin/Pages/SettingsPage.php:135
+#: templates/admin/homepage/parts/banner.php:31
+#: templates/admin/homepage/parts/customization-item.php:29
+#: templates/admin/homepage/parts/product-group.php:52
+#: templates/admin/homepage/parts/simple-item.php:30
+#: templates/admin/homepage/tabs/cta.php:34
+msgid "Disabled"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:155
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:90
+msgid "Display"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:166
+msgid "Display Mode"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:365
+msgid "Display title"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:114
+msgid "Do not show a fallback banner"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:175
+msgid "Download CSV"
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:991
+#: templates/single-gm_product.php:46
+msgid "Download Datasheet"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:176
+msgid "Download sample CSV"
+msgstr ""
+
+#: templates/single-gm_certificate.php:74
+msgid "Download the certificate document for your records."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:161
+#: src/Inquiry/Admin/Pages/FormsPage.php:145
+msgid "Draft"
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:103
+msgid "Drag rows or use ↑ / ↓ to reorder. Certificates that are deleted, drafted or disabled are hidden on the frontend, but their IDs stay in the configuration."
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:102
+msgid "Drag rows or use ↑ / ↓ to reorder. Duplicate IDs are removed when saved."
+msgstr ""
+
+#: src/Admin/Product/ProductListEnhancer.php:154
+#: src/Inquiry/Admin/Pages/FormsPage.php:182
+msgid "Duplicate"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:148
+msgid "Duplicate Existing Form"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:579
+msgid "Duplicate field key “%s”."
+msgstr ""
+
+#: templates/homepage/sections/applications.php:50
+msgid "EXPLORE APPLICATION"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:105
+msgid "Each capability has Sort Order and Status; all four can be enabled or disabled independently."
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:122
+msgid "Each content type gets its own URL base. These never change the WordPress permalink setting and never touch WooCommerce paths."
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:765
+msgid "Each type is a controlled specification template. Pick a type to see its products."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:386
+#: src/Admin/ProductType/ProductTypePage.php:365
+#: src/Inquiry/Admin/Pages/FormsPage.php:178
+msgid "Edit"
+msgstr ""
+
+#: src/Content/PostTypes.php:159
+#: src/Content/Taxonomies.php:100
+msgid "Edit %s"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:422
+msgid "Edit group"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:410
+msgid "Edit type"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:207
+#: src/Inquiry/Email/EmailDispatcher.php:351
+#: src/Inquiry/Services/FormService.php:33
+msgid "Email"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:215
+msgid "Email Brand Name"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:230
+msgid "Email Failed"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:37
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:159
+msgid "Email Logs"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:35
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:96
+msgid "Email Notifications"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:35
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:108
+msgid "Email Settings"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:212
+msgid "Email Signature"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:173
+msgid "Email Type"
+msgstr ""
+
+#: src/Inquiry/Email/EmailDispatcher.php:175
+msgid "Email log #%1$s resent by an administrator as log #%2$s."
+msgstr ""
+
+#: src/Inquiry/Email/EmailDispatcher.php:124
+msgid "Email log #%s retried by an administrator."
+msgstr ""
+
+#: src/Inquiry/Email/EmailQueueWorker.php:89
+msgid "Email payload is missing or invalid."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:76
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:132
+msgid "Email queued for resend. The action is recorded."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:73
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:122
+msgid "Email queued for retry."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:323
+msgid "Email settings are not configured yet."
+msgstr ""
+
+#: src/Inquiry/Email/EmailQueueWorker.php:102
+msgid "Email settings are not configured. Open Email Settings, save a sending account, then retry this email."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:90
+msgid "Email settings saved."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:361
+msgid "Emails"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:106
+msgid "Enable admin notification"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:137
+msgid "Enable customer confirmation"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:96
+msgid "Enable this banner"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:541
+#: src/Homepage/HomepageAdminFields.php:140
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:169
+#: src/Inquiry/Admin/Pages/SettingsPage.php:122
+#: templates/admin/homepage/parts/banner.php:31
+#: templates/admin/homepage/parts/customization-item.php:29
+#: templates/admin/homepage/parts/product-group.php:52
+#: templates/admin/homepage/parts/simple-item.php:30
+#: templates/admin/homepage/tabs/cta.php:34
+msgid "Enabled"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:159
+msgid "Encryption"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:111
+msgid "Energy"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:319
+msgid "Enter a valid Test Recipient."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:52
+msgid "Enter the SMTP details supplied by your mail provider."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:134
+msgid "Event Retention (days)"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:671
+msgid "Every product of these types matches automatically, including future ones. This is a rule, not a copied list."
+msgstr ""
+
+#: src/SEO/SEOContext.php:167
+msgid "Every product type is a controlled specification template. Pick a type to see its products, datasheets and certifications."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:324
+msgid "Existing types"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:105
+msgid "Existing website Cookie Consent integration"
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:30
+#: templates/admin/homepage/parts/product-group.php:58
+msgid "Expand"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:32
+msgid "Expand Banner Fields"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:131
+msgid "Experiment"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:260
+msgid "Expiry date"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:405
+msgid "Explore our battery product groups for distributors, wholesalers and OEM projects. Select a category to view its featured products."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:128
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:222
+msgid "Export"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:151
+msgid "Export Email Logs / Inquiries CSV to reconcile leads with Google Ads and CRM reporting."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:161
+msgid "Export Logs"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:58
+msgid "Eyebrow"
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:109
+#: src/Relations/RelationTypes.php:82
+#: templates/parts/product/relations.php:102
+#: templates/product-type.php:82
+#: templates/single-gm_product.php:86
+msgid "FAQ"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:74
+msgid "FAQ Category"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:143
+msgid "FAQ List Page"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:31
+msgid "FAQ Page"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:136
+msgid "FAQ Page (auto-linked archive)"
+msgstr ""
+
+#: templates/archive-gm_faq.php:29
+msgid "FAQ categories"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:415
+msgid "FAQs"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:126
+msgid "Factory"
+msgstr ""
+
+#: templates/admin/homepage/tabs/advantages.php:22
+msgid "Factory Advantages"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:78
+msgid "Factory Capabilities"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:43
+msgid "Factory Image<br>1400 × 1100"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:38
+msgid "Factory Main Image"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:33
+msgid "Factory Section Content"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:23
+msgid "Factory Strength & Quality Control"
+msgstr ""
+
+#: templates/homepage/sections/advantages.php:16
+msgid "Factory advantages"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:163
+msgid "Factory capability %d: Title is required."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:156
+msgid "Factory section"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:156
+msgid "Factory section: Factory Main Image"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:151
+msgid "Factory section: Section Heading is required."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:186
+msgid "Failed"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:111
+msgid "Fallback Consent Banner"
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:112
+msgid "Fallback prefix for product section titles when a product has no Product Key: brand + product type + model, e.g. “Your Brand Alkaline Battery AA-LR6 Technical Specifications”. Leave empty to use the site title."
+msgstr ""
+
+#: src/Content/PostTypes.php:168
+msgid "Featured Image"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:260
+#: src/Integrations/Elementor/DynamicTags/ProductFieldTag.php:68
+msgid "Field"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:557
+msgid "Field #%d: label is required."
+msgstr ""
+
+#: src/Inquiry/Admin/InquiryAssets.php:65
+msgid "Field key may only contain lowercase letters, numbers and underscores."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:567
+msgid "Field key “%s” is invalid. Use lowercase letters, numbers and underscores."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:573
+msgid "Field key “%s” is reserved."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:250
+msgid "Field label"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:603
+msgid "Field “%s”: at least one option is required."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:336
+#: src/Inquiry/Admin/Pages/BuilderPage.php:203
+msgid "Fields"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:244
+msgid "Fields belong to the selected Product Type. Every field is a single-line text input (max 220 characters). Empty fields are not shown on the frontend."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:364
+msgid "File"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:97
+msgid "File Check"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:42
+msgid "File Upload"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:398
+msgid "Files live in the Media Library. Multiple versions and languages are allowed; only active ones are shown on the frontend."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:198
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:270
+msgid "Filter"
+msgstr ""
+
+#: templates/archive-gm_application.php:17
+msgid "Find the battery solution for your application, with recommended battery types and voltages."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:129
+msgid "Flask"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:560
+msgid "Flexible customization support to help bring your battery product requirements and brand vision to market."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:478
+msgid "Follow links"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:337
+msgid "Follow-up & Internal Notes"
+msgstr ""
+
+#: templates/admin/homepage/tabs/cta.php:28
+msgid "Footer 边界说明："
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:216
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:68
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:80
+msgid "Form"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:36
+#: src/Inquiry/Admin/Pages/BuilderPage.php:127
+msgid "Form Builder"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:154
+msgid "Form Name"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:36
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:131
+msgid "Form Templates"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:108
+msgid "Form deleted."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:95
+msgid "Form disabled. Existing inquiries are not affected."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:88
+msgid "Form duplicated as an independent draft."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:404
+msgid "Form name is required."
+msgstr ""
+
+#: src/Inquiry/Admin/Preview.php:43
+#: src/Inquiry/Services/FormService.php:394
+msgid "Form not found."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:105
+msgid "Form not found. Select a form from the Forms list."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:101
+msgid "Form published."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:83
+msgid "Form saved. Published pages use the latest version."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:591
+msgid "Form shown in the Contact Us block on this Product Type page. Leave as default to use the standard inquiry form."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:538
+msgid "Form shown in the Contact Us block on this group page. Leave as default to use the standard inquiry form."
+msgstr ""
+
+#: src/Inquiry/Admin/MetaBoxes/FormAssociationMetaBox.php:90
+msgid "Form used by the inquiry / Contact Us block on this page. Leave as default to use the standard inquiry form."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:36
+#: src/Inquiry/Admin/Pages/FormsPage.php:129
+msgid "Forms"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:344
+msgid "Free text (e.g. 1.5V, 3.0V). Independent from the battery types list — no pairing is expressed."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:390
+msgid "Free text, ordered. The order here is the order on the frontend."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:313
+msgid "Free text. No fixed option list — type anything (e.g. Alkaline coin cell, Li-Mn pouch)."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:187
+msgid "Free text: e.g. 10,000 pcs / 5,000 sets / Monthly requirement: 50,000 pcs."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:196
+msgid "From Email"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:192
+msgid "From Email is not valid."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:208
+msgid "From Email is required."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:192
+msgid "From Name"
+msgstr ""
+
+#: templates/archive-gm_service.php:17
+msgid "From pack design and capacity customization to packaging and private label."
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:52
+#: src/Admin/Settings/GeneralSettingsPage.php:53
+#: src/Admin/Settings/GeneralSettingsPage.php:92
+msgid "Frontend Settings"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:364
+msgid "Frontend floor order: smaller numbers first."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:138
+msgid "Full width"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:119
+msgid "Gamepad"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:114
+msgid "Gauge"
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:392
+#: src/Frontend/TemplateContext.php:958
+#: src/Homepage/HomepageIcons.php:144
+msgid "General"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:87
+msgid "General submission, spam and access settings."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:433
+msgid "Generic FAQ: not linked to any product, shown on the FAQ page only."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:147
+msgid "Globe"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:41
+msgid "Gmail / Google Workspace"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:146
+msgid "Google Ads / GA4 Preparation"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:217
+msgid "Granted"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:195
+msgid "Group deleted."
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:56
+msgid "Group inactive"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:54
+msgid "Group missing"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:200
+msgid "Group name is required."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:177
+msgid "Group not found."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:254
+msgid "Group saved."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:514
+msgid "Group thumbnail / icon"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:257
+msgid "Group “%s” created."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:82
+msgid "H1 Heading"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:139
+msgid "Half width"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:90
+msgid "Handshake"
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:58
+#: templates/admin/homepage/tabs/cta.php:39
+msgid "Heading"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:91
+msgid "Headset"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:278
+msgid "Help Text"
+msgstr ""
+
+#: templates/admin/homepage/tabs/hero.php:22
+msgid "Hero Banners"
+msgstr ""
+
+#: templates/admin/homepage/tabs/hero.php:33
+msgid "Hero Eyebrow"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:44
+msgid "Hero banner %d"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:224
+msgid "Hero banner %d has no Desktop Image. The built-in fallback image will be used until a real image is selected."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:459
+msgid "Hero image (full width)"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:43
+msgid "Hidden"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:117
+#: src/SEO/Schema.php:342
+#: templates/archive-gm_certificate.php:44
+#: templates/archive-gm_faq.php:18
+#: templates/archive-gm_product.php:39
+#: templates/parts/archive-view.php:13
+#: templates/parts/content/single.php:13
+#: templates/parts/product/hero.php:15
+#: templates/product-type.php:33
+#: templates/product-types.php:15
+#: templates/single-gm_application.php:21
+#: templates/single-gm_certificate.php:21
+#: templates/single-gm_product.php:92
+#: templates/single-gm_service.php:21
+#: templates/taxonomy-gm_product_group.php:108
+msgid "Home"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:84
+#: src/Homepage/HomepageAdmin.php:85
+msgid "Homepage"
+msgstr ""
+
+#: templates/admin/homepage/page.php:76
+msgid "Homepage Backend V1.0 · 首页主体内容管理"
+msgstr ""
+
+#: templates/admin/homepage/page.php:163
+msgid "Homepage CSS/JS loads only on the homepage and its preview. Header and footer are rendered by the active WordPress theme."
+msgstr ""
+
+#: templates/admin/homepage/tabs/cta.php:33
+msgid "Homepage CTA"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:147
+msgid "Homepage Heading Structure"
+msgstr ""
+
+#: templates/admin/homepage/page.php:75
+msgid "Homepage Settings"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:226
+msgid "Homepage admin template is missing."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:120
+msgid "Honeypot"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:93
+msgid "Honor the website’s existing Cookie Consent platform."
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:966
+#: templates/single-gm_product.php:330
+msgid "Hot FAQ"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:107
+#: src/Inquiry/Services/FormService.php:249
+msgid "I agree to be contacted about this inquiry."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:154
+msgid "ID"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:138
+msgid "IP Retention (days)"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:142
+msgid "IP Retention applies to visitor tracking and inquiry submission IP addresses. Suggested defaults only; final periods require your privacy policy and legal review."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:206
+msgid "ISO 4217, e.g. USD"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:95
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:142
+#: templates/admin/homepage/parts/simple-item.php:37
+#: templates/admin/homepage/tabs/applications.php:64
+msgid "Icon"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:483
+msgid "If a supported SEO plugin is active, these values are handed to it instead of being printed twice."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:222
+msgid "If you need a customized battery pack, please tell us the required voltage, capacity, cell type and protection board specifications."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:327
+msgid "If you received it, the sending account works."
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:38
+msgid "Image"
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:50
+#: templates/admin/homepage/tabs/factory.php:50
+msgid "Image Alt"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:72
+msgid "Image Alt Text"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:54
+msgid "Image Caption"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:182
+msgid "Import"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:69
+#: src/Admin/Product/ProductImportExport.php:70
+msgid "Import / Export"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:188
+msgid "Import CSV"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:110
+msgid "Import finished: %1$d created, %2$d updated, %3$d skipped."
+msgstr ""
+
+#: templates/single-gm_product.php:153
+msgid "In Stock."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:90
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:135
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:393
+#: src/Admin/ProductGroup/ProductGroupPage.php:373
+#: src/Admin/ProductGroup/ProductGroupPage.php:453
+#: src/Admin/ProductType/ProductTypePage.php:360
+#: src/Admin/ProductType/ProductTypePage.php:573
+msgid "Inactive"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:92
+msgid "Inactive groups keep their data and URLs but are hidden from navigation."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:132
+msgid "Include consent-permitted visitor summary"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:130
+msgid "Include inquiry details"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:131
+msgid "Include source page"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:74
+#: templates/admin/homepage/tabs/seo.php:125
+msgid "Index, Follow"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:127
+msgid "Index, Nofollow"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:162
+#: src/Admin/ProductType/ProductTypePage.php:531
+msgid "Indexable"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:168
+#: src/Inquiry/Admin/Pages/FormsPage.php:139
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:93
+msgid "Inline"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:141
+msgid "Inline + Popup"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:33
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:217
+msgid "Inquiries"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:148
+msgid "Inquiries now capture GCLID / GBRAID / WBRAID, UTM source / medium / campaign / term / content, landing page and referrer."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:208
+msgid "Inquiry"
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:290
+msgid "Inquiry %1$s submitted from %2$s"
+msgstr ""
+
+#: src/Inquiry/Admin/InquiryMenu.php:101
+#: src/Inquiry/Admin/InquiryMenu.php:102
+#: src/Inquiry/Integrations/Elementor/InquiryElementor.php:59
+msgid "Inquiry & Forms"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:35
+msgid "Inquiry Detail"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:529
+#: src/Admin/ProductType/ProductTypePage.php:582
+#: src/Inquiry/Admin/MetaBoxes/FormAssociationMetaBox.php:58
+#: src/Inquiry/Admin/MetaBoxes/FormAssociationMetaBox.php:79
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:34
+msgid "Inquiry Form"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:169
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:296
+#: src/Inquiry/Email/EmailDispatcher.php:349
+msgid "Inquiry ID"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:239
+msgid "Inquiry ID, customer, email, product"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:153
+msgid "Inquiry No."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:172
+msgid "Inquiry Products"
+msgstr ""
+
+#: templates/inquiry/email/customer.php:55
+msgid "Inquiry Summary"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:136
+msgid "Inquiry deleted."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:265
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:412
+msgid "Inquiry is saved independently of email delivery. Retry failed jobs only; successful messages require explicit resend and audit."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:85
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:165
+msgid "Inquiry not found."
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:235
+msgid "Inquiry reference number"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:343
+msgid "Internal note (never sent to the customer)"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:260
+msgid "Internal only, never shown on the frontend."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:475
+#: src/Admin/ProductType/ProductTypePage.php:504
+msgid "Intro text"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:308
+msgid "Invalid Product Group."
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:166
+msgid "Invalid editor switch request."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:383
+msgid "Invalid object type."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:255
+msgid "Invalid payload: the homepage settings object is missing."
+msgstr ""
+
+#: src/Inquiry/Email/WpMailer.php:45
+msgid "Invalid recipient email address."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:259
+msgid "Issue date"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:258
+msgid "Issuing body"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:335
+#: src/Inquiry/Admin/Pages/BuilderPage.php:209
+msgid "Key"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:85
+msgid "Key Features"
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:1353
+msgid "Knowledge Center"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:208
+msgid "Label"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:544
+#: src/Admin/Product/ProductMetaBoxes.php:201
+#: src/Admin/Product/ProductMetaBoxes.php:367
+msgid "Language"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:264
+msgid "Last Test: %1$s　Result: %2$s　Last Error: %3$s (redacted)"
+msgstr ""
+
+#: templates/admin/homepage/page.php:98
+msgid "Last saved:"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:140
+msgid "Leaf"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:112
+msgid "Leave blank to let the SEO plugin / archive description handle it"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:108
+msgid "Leave blank to use the archive title"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:53
+msgid "Leave blank to use the homepage canonical URL"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:116
+msgid "Leave blank to use the list page URL"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:197
+msgid "Leave empty to hide the consent checkbox (not recommended)."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:538
+msgid "Leave empty to hide this button."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:522
+msgid "Leave empty to use the intro text. 120–155 characters recommended."
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:156
+msgid "Leave empty to use the selected Product Group archive link automatically."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:517
+msgid "Leave empty to use the type name. Only shown on the type detail page."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:361
+msgid "Level"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:325
+msgid "Level 2"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:326
+msgid "Level 3"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:148
+msgid "Lightbulb"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:537
+msgid "Line %1$d failed: %2$s"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:487
+msgid "Line %1$d skipped: unknown Product Type \"%2$s\"."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:499
+msgid "Line %d skipped: Field Values is not valid JSON."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:479
+msgid "Line %d skipped: Title is empty."
+msgstr ""
+
+#: templates/admin/homepage/parts/simple-item.php:49
+msgid "Link URL"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:173
+#: templates/admin/homepage/parts/product-group.php:138
+msgid "Linked"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:91
+msgid "List Page SEO (Product / Application / FAQ / Certificate / Service)"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:464
+msgid "List thumbnail (square)"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:159
+msgid "Loading…"
+msgstr ""
+
+#: templates/admin/homepage/tabs/cta.php:63
+msgid "Logo · Footer Navigation · Company Information · Contact Details · Privacy Policy · Copyright"
+msgstr ""
+
+#: src/Admin/Content/CertificateGroupFields.php:78
+msgid "Lower numbers are shown first on the certificate page."
+msgstr ""
+
+#: src/Admin/Content/CertificateGroupFields.php:55
+msgid "Lower numbers are shown first on the certificate page. Leave room between values (10, 20, 30)."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:243
+msgid "Lower numbers come first on the frontend. 0 falls back to the default order (newest first). Leave room between values (10, 20, 30) if you may insert items later."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:93
+msgid "Mail"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:120
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:134
+msgid "Mail Method"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:80
+msgid "Main Heading"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:218
+msgid "Manage customer leads and follow-up."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:137
+msgid "Manage product groups. Groups are for navigation and archives; they are independent of Product Type specification templates."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:496
+msgid "Manual"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:457
+msgid "Manually linked products"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:51
+msgid "Manufacturing facility"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:102
+msgid "Map Pin"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:663
+msgid "Matched Product Types"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:298
+msgid "Max length"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:129
+msgid "Maximum inquiries from the same visitor (or IP when no visitor ID exists) per calendar day."
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:44
+msgid "Media library Attachment ID; WebP recommended. If empty, the built-in placeholder is used."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:116
+msgid "Medical"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:467
+#: templates/admin/homepage/tabs/seo.php:48
+#: templates/admin/homepage/tabs/seo.php:111
+msgid "Meta Description"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:532
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:156
+#: src/Admin/ProductGroup/ProductGroupPage.php:555
+#: src/Admin/ProductType/ProductTypePage.php:520
+msgid "Meta description"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:132
+msgid "Microscope"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:84
+msgid "Missing group #%d"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:59
+#: templates/admin/homepage/parts/banner.php:60
+msgid "Mobile Image"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:65
+msgid "Mobile<br>750 × 900"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:166
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:224
+msgid "Model"
+msgstr ""
+
+#: templates/parts/floors.php:27
+msgid "More >>"
+msgstr ""
+
+#: templates/single-gm_product.php:332
+msgid "More FAQs >>"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:172
+#: templates/admin/homepage/parts/product-group.php:143
+#: templates/admin/homepage/tabs/applications.php:94
+#: templates/admin/homepage/tabs/certifications.php:95
+msgid "Move down"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:171
+#: templates/admin/homepage/parts/product-group.php:142
+#: templates/admin/homepage/tabs/applications.php:93
+#: templates/admin/homepage/tabs/certifications.php:94
+msgid "Move up"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:528
+msgid "Must be an absolute URL. Leave empty to use the automatic link."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:441
+msgid "Must be unique. Shown in the product editor."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:432
+#: src/Admin/ProductType/ProductTypePage.php:334
+#: src/Inquiry/Admin/Pages/FormsPage.php:153
+msgid "Name"
+msgstr ""
+
+#: templates/parts/cta.php:23
+msgid "Need Help With Your Battery Project?"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:358
+msgid "Nested"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:27
+msgid "NetEase Enterprise Mail (recommended)"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:152
+msgid "Never include internal notes, assignee, IP or internal visitor journey. Customer email is Reply-To only, not From."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:200
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:227
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:52
+msgid "New"
+msgstr ""
+
+#: src/Content/PostTypes.php:160
+msgid "New %s"
+msgstr ""
+
+#: src/Content/Taxonomies.php:101
+msgid "New %s Name"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:29
+msgid "New banner"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:422
+msgid "New group"
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:27
+#: templates/admin/homepage/parts/simple-item.php:28
+msgid "New item"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:50
+msgid "New product group"
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:145
+msgid "New question"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:417
+msgid "New type"
+msgstr ""
+
+#: src/Homepage/HomepageRenderer.php:102
+#: templates/homepage/sections/hero.php:73
+msgid "Next banner"
+msgstr ""
+
+#: src/Content/PostTypes.php:164
+#: src/Content/Taxonomies.php:105
+msgid "No %s found"
+msgstr ""
+
+#: src/Content/PostTypes.php:165
+msgid "No %s found in Trash"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:95
+msgid "No FAQ categories yet. Create one under FAQ → FAQ Categories."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:153
+msgid "No Google script or cookie is loaded by this plugin. Google tags remain under your Consent Mode / CMP control."
+msgstr ""
+
+#: templates/single-gm_certificate.php:80
+msgid "No PDF uploaded"
+msgstr ""
+
+#: templates/archive-gm_application.php:18
+msgid "No applications found."
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:72
+msgid "No applications selected yet."
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:73
+msgid "No certificates selected yet."
+msgstr ""
+
+#: templates/archive-gm_certificate.php:22
+msgid "No certifications found."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:302
+msgid "No click ID or campaign parameters were recorded. Direct and organic visits normally have none; for Google Ads, enable auto-tagging and accept analytics consent before submitting."
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:163
+msgid "No conflicts detected"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:219
+msgid "No email logs yet."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:376
+msgid "No email tasks yet."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:162
+msgid "No forms yet."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:298
+msgid "No groups yet. Create the first one on the right."
+msgstr ""
+
+#: templates/single-gm_product.php:108
+msgid "No image"
+msgstr ""
+
+#: templates/single-gm_certificate.php:66
+msgid "No image uploaded"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:287
+msgid "No inquiries selected."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:156
+msgid "No inquiries were deleted. They may have already been removed."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:307
+msgid "No inquiries yet. Submissions from the website will appear here."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:160
+msgid "No matching items found."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:419
+msgid "No product groups yet."
+msgstr ""
+
+#: templates/product-types.php:28
+msgid "No product types yet."
+msgstr ""
+
+#: src/Inquiry/Admin/InquiryAssets.php:66
+msgid "No products available for this Product Type."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:285
+#: templates/archive-gm_product.php:21
+msgid "No products found."
+msgstr ""
+
+#: templates/taxonomy-gm_product_group.php:49
+msgid "No products in this group yet."
+msgstr ""
+
+#: templates/taxonomy-gm_product_group.php:86
+msgid "No products of this type in this group yet."
+msgstr ""
+
+#: templates/product-type.php:55
+msgid "No products of this type yet."
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:117
+msgid "No products selected yet. Choose a Product Group, then click “Select Products”."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:227
+msgid "No products selected."
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:969
+msgid "No questions found."
+msgstr ""
+
+#: templates/archive-gm_service.php:18
+msgid "No services found."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:328
+msgid "No types yet. Create one below."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:280
+msgid "No visitor profile was attached to this inquiry. This normally means analytics consent was not granted, or the visitor cookie was not established before the form was submitted. New inquiries will show a journey once consent is given."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:75
+#: templates/admin/homepage/tabs/seo.php:126
+msgid "Noindex, Follow"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:128
+msgid "Noindex, Nofollow"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:603
+msgid "Nominal Voltage
+Capacity
+Chemistry"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:129
+#: src/Inquiry/Email/MailSettings.php:134
+msgid "Not Configured"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:106
+msgid "Not detected — tracking disabled"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:174
+#: templates/admin/homepage/parts/product-group.php:138
+msgid "Not linked"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:217
+msgid "Not recorded"
+msgstr ""
+
+#: src/Admin/Content/ContentSaveHandler.php:194
+msgid "Not saved."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:112
+msgid "Note added."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:109
+msgid "Note cannot be empty."
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:675
+#: templates/parts/cards.php:13
+#: templates/parts/floors.php:16
+msgid "Nothing here yet."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:81
+msgid "Notification rules saved."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:34
+msgid "Number"
+msgstr ""
+
+#: templates/homepage/sections/hero.php:66
+msgid "OEM & ODM"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:558
+msgid "OEM & ODM SERVICES"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:559
+#: templates/admin/homepage/tabs/customization.php:23
+#: templates/admin/homepage/tabs/seo.php:155
+msgid "OEM Battery Customization"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:61
+msgid "OG Image<br>1200 × 630"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:403
+msgid "OUR PRODUCT RANGE"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:606
+msgid "One field name per line. No type, unit or required flag — every field is a single-line text input (max 220 characters) and is shown on the product page only when it has a value."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:191
+msgid "One or more selected products are no longer available. Please select them again."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:415
+msgid "Only .csv files can be imported."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:289
+msgid "Only events collected after consent are stored."
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:89
+msgid "Only existing Product Groups. Products are shown only when explicitly linked to this group (parent groups are not inherited)."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:73
+msgid "Only failed emails can be retried."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:639
+msgid "Only one “%s” field is allowed per form."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:102
+msgid "Only product data is included. Certificates, applications, services and FAQs are not imported or exported."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:76
+msgid "Only sent emails can be resent."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:182
+msgid "Only valid parents are listed: itself, its descendants and groups already at max depth are excluded."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:56
+msgid "Open Graph Image"
+msgstr ""
+
+#: templates/parts/content/single.php:38
+msgid "Open certificate PDF"
+msgstr ""
+
+#: templates/admin/homepage/parts/simple-item.php:50
+#: templates/admin/homepage/tabs/factory.php:55
+msgid "Optional"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:267
+msgid "Optional PDF for preview / download. Keep under 10 MB."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:97
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:145
+msgid "Optional image used in navigation and archive headers."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:139
+msgid "Optional. Adding your company name helps us reply faster."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:457
+msgid "Optional. Leave empty to generate from the name. Permanent once created."
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:65
+msgid "Optional. Leave empty to keep the current solid-color hero."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:151
+msgid "Optional. WhatsApp is the fastest — we usually reply within 1 hour."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:294
+msgid "Options (one per line)"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:363
+#: src/Content/PostTypes.php:55
+#: templates/admin/homepage/parts/product-group.php:109
+#: templates/admin/homepage/tabs/applications.php:63
+#: templates/admin/homepage/tabs/certifications.php:64
+msgid "Order"
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:457
+msgid "Other"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:39
+msgid "Other Control"
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:468
+#: src/Frontend/TemplateContext.php:565
+msgid "Other certifications"
+msgstr ""
+
+#: src/Frontend/TemplateContext.php:479
+msgid "Other products"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:84
+msgid "Output from the first enabled Banner Heading. Do not add a second H1."
+msgstr ""
+
+#: src/Admin/Menu.php:63
+#: src/Admin/Menu.php:64
+#: templates/single-gm_product.php:82
+msgid "Overview"
+msgstr ""
+
+#: templates/admin/homepage/tabs/advantages.php:29
+msgid "PC 一排 4 项；移动端两排（2 × 2）。建议每项标题简短，描述不超过约 90 个字符。图标优先使用统一风格 SVG / 图标库，不建议上传复杂图片。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:29
+msgid "PC 左侧大图、右侧 2 × 2 能力标签；移动端上图下方 2 × 2。工厂主图建议 1400 × 1100 px（接近 4:3），图片应真实反映工厂、设备或检测环境；避免无关图库图。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:60
+msgid "PHP"
+msgstr ""
+
+#: src/Core/Environment.php:107
+msgid "PHP 版本过低：当前 %1$s，最低要求 %2$s。"
+msgstr ""
+
+#: src/Inquiry/Email/SmtpMailer.php:80
+msgid "PHPMailer is not available on this site."
+msgstr ""
+
+#: src/Homepage/HomepageData.php:505
+msgid "POWERING MANY INDUSTRIES"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:100
+msgid "Package"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:139
+msgid "Page Buttons"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:128
+msgid "Page views and form events only after consent"
+msgstr ""
+
+#: templates/parts/pagination.php:38
+msgid "Pagination"
+msgstr ""
+
+#: templates/single-gm_product.php:205
+msgid "Parameter"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:172
+#: src/Content/Taxonomies.php:102
+msgid "Parent"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:440
+msgid "Parent group"
+msgstr ""
+
+#: src/Content/Taxonomies.php:103
+msgid "Parent:"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:184
+msgid "Pending"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:458
+msgid "Permanent: product values are stored against it."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:163
+#: src/Homepage/HomepageAdmin.php:249
+#: src/Homepage/HomepageAdmin.php:297
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:87
+#: src/Inquiry/Admin/Preview.php:33
+msgid "Permission denied."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:94
+msgid "Phone"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:209
+#: src/Inquiry/Email/EmailDispatcher.php:353
+#: src/Inquiry/Email/EmailTemplateRenderer.php:239
+#: src/Inquiry/Services/FormService.php:148
+msgid "Phone / WhatsApp"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:274
+msgid "Placeholder"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:409
+msgid "Please choose a CSV file to import."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:376
+msgid "Please choose a valid Product Type."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:382
+msgid "Please choose a valid country."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:393
+msgid "Please choose a valid option."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:108
+msgid "Please confirm that you agree to be contacted about this inquiry."
+msgstr ""
+
+#: src/Inquiry/Frontend/InquiryFrontend.php:199
+msgid "Please fill in the required fields."
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:260
+msgid "Please select"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:156
+msgid "Please select a Product Group first."
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:309
+msgid "Please select a Product Type"
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:297
+msgid "Please select a country"
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:197
+msgid "Please select at least one published Product."
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:148
+msgid "Please solve this simple sum to prove you are human."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:169
+#: src/Inquiry/Admin/Pages/FormsPage.php:140
+msgid "Popup"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:172
+msgid "Popup is triggered by the page CTA buttons. Both shows the inline form and keeps the popup trigger."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:213
+#: src/Inquiry/Email/EmailDispatcher.php:358
+#: src/Inquiry/Services/FormService.php:208
+msgid "Postal Code"
+msgstr ""
+
+#: src/Admin/Credit.php:53
+msgid "Powered by"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:140
+msgid "Prebuilt lead form with standard fields."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:380
+#: src/Admin/ProductType/ProductTypePage.php:368
+#: src/Admin/ProductType/ProductTypePage.php:415
+#: src/Homepage/HomepageRenderer.php:214
+#: src/Inquiry/Admin/Pages/BuilderPage.php:122
+#: templates/admin/homepage/page.php:80
+#: templates/admin/homepage/page.php:155
+msgid "Preview"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:165
+#: templates/admin/homepage/page.php:168
+msgid "Preview Homepage"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:166
+#: templates/admin/homepage/page.php:172
+msgid "Preview Saved Version"
+msgstr ""
+
+#: src/Inquiry/Admin/Preview.php:74
+msgid "Preview only. Submissions from this preview are still validated and stored if you submit."
+msgstr ""
+
+#: src/Homepage/HomepagePreview.php:135
+msgid "Preview unavailable"
+msgstr ""
+
+#: src/Homepage/HomepageRenderer.php:101
+#: templates/homepage/sections/hero.php:72
+msgid "Previous banner"
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:168
+msgid "Privacy Policy"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:77
+msgid "Privacy settings saved."
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:169
+msgid "Problem"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:201
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:228
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:53
+msgid "Processing"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:480
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:224
+#: src/Inquiry/Email/EmailTemplateRenderer.php:154
+#: templates/admin/homepage/parts/product-group.php:110
+msgid "Product"
+msgstr ""
+
+#: src/Integrations/Elementor/DynamicTags/ProductFieldTag.php:41
+msgid "Product Field"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:94
+msgid "Product Gallery"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:134
+#: src/Admin/Product/ProductListEnhancer.php:60
+#: src/Admin/ProductGroup/ProductGroupPage.php:135
+#: templates/admin/homepage/parts/product-group.php:66
+msgid "Product Group"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:293
+msgid "Product Group list"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:59
+#: src/Admin/ProductGroup/ProductGroupPage.php:60
+#: src/Admin/Settings/UrlSettingsPage.php:105
+msgid "Product Groups"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:101
+msgid "Product Import / Export"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:130
+#: src/Admin/Product/ProductMetaBoxes.php:498
+msgid "Product Key"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:135
+msgid "Product List Page"
+msgstr ""
+
+#: src/Admin/Menu.php:51
+#: src/Admin/Menu.php:52
+#: src/Integrations/Elementor/ElementorIntegration.php:73
+msgid "Product Management"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:45
+msgid "Product Management · 企业官网概览"
+msgstr ""
+
+#: src/Core/Activator.php:36
+msgid "Product Management 无法启用"
+msgstr ""
+
+#: src/Core/Environment.php:170
+msgid "Product Management 未启动：运行环境不满足要求。"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:41
+msgid "Product Multi-select"
+msgstr ""
+
+#: templates/single-gm_product.php:317
+msgid "Product Overview"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:67
+msgid "Product Setup"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:152
+#: src/Admin/Product/ProductListEnhancer.php:77
+#: src/Admin/Product/ProductMetaBoxes.php:173
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:251
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:210
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:224
+#: src/Inquiry/Email/EmailDispatcher.php:355
+#: src/Inquiry/Email/EmailTemplateRenderer.php:241
+#: src/Inquiry/Services/FormService.php:40
+#: src/Inquiry/Services/FormService.php:160
+msgid "Product Type"
+msgstr ""
+
+#: src/Fields/ProductTypeRegistry.php:239
+msgid "Product Type Key 一经创建不可修改，否则已有产品会全部失去类型归属。"
+msgstr ""
+
+#: src/Fields/ProductTypeRegistry.php:162
+msgid "Product Type Key 只能包含小写字母、数字与下划线。"
+msgstr ""
+
+#: src/Admin/Assets.php:66
+msgid "Product Type changed. Fields reload after saving; values of fields that no longer belong to this type are kept in the database but hidden."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:516
+msgid "Product Type matches cannot be removed here — change the type targets or the product type instead."
+msgstr ""
+
+#: src/Fields/ProductTypeRegistry.php:233
+#: src/Fields/ProductTypeRegistry.php:337
+#: src/Fields/ProductTypeRegistry.php:378
+#: src/Fields/ProductTypeRegistry.php:474
+msgid "Product Type 不存在。"
+msgstr ""
+
+#: src/Services/DynamicFieldService.php:88
+msgid "Product Type 不存在或已被删除。"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:504
+msgid "Product Type: %s"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:85
+#: src/Admin/ProductType/ProductTypePage.php:86
+#: src/Admin/ProductType/ProductTypePage.php:117
+#: templates/product-type.php:34
+msgid "Product Types"
+msgstr ""
+
+#: src/Fields/ProductTypeRegistry.php:175
+msgid "Product Type「%s」已存在，Key 不可重复。"
+msgstr ""
+
+#: templates/single-gm_product.php:372
+msgid "Product actions"
+msgstr ""
+
+#: src/Admin/Product/ProductListEnhancer.php:241
+msgid "Product duplicated as a draft. Review it before publishing."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:240
+msgid "Product names and models are snapshots taken at submission time; they do not change if the product is renamed or unpublished."
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:327
+msgid "Product options are queried from Product Management only. Selecting a Product Type filters this list."
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:132
+msgid "Product page"
+msgstr ""
+
+#: templates/single-gm_product.php:180
+msgid "Product sections"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:76
+#: src/Homepage/HomepageValidator.php:234
+msgid "Product tab %d"
+msgstr ""
+
+#: templates/product-type.php:24
+msgid "Product type not found"
+msgstr ""
+
+#: src/Admin/Product/ProductSaveHandler.php:255
+msgid "Product was not saved."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:337
+#: src/Admin/Settings/UrlSettingsPage.php:104
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:298
+#: src/Inquiry/Email/EmailDispatcher.php:354
+#: src/SEO/Schema.php:346
+#: templates/single-gm_product.php:93
+#: templates/taxonomy-gm_product_group.php:109
+msgid "Products"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:567
+msgid "Products do not inherit their parent group: a product appears in a group only when it is explicitly assigned. One product can belong to several groups."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:153
+msgid "Products section"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:192
+#: templates/inquiry/email/customer.php:24
+msgid "Professional Battery Manufacturer | OEM & ODM Solutions"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:103
+msgid "Provider"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:183
+msgid "Publish"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:495
+#: src/Inquiry/Admin/Pages/BuilderPage.php:160
+#: src/Inquiry/Admin/Pages/FormsPage.php:144
+msgid "Published"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:184
+msgid "Purchase Quantity"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:242
+msgid "Purchase quantity"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:203
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:229
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:55
+msgid "Qualified"
+msgstr ""
+
+#: templates/homepage/sections/hero.php:67
+msgid "Quality Focused"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:299
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:211
+#: src/Inquiry/Email/EmailDispatcher.php:356
+#: src/Inquiry/Email/EmailTemplateRenderer.php:155
+msgid "Quantity"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:220
+msgid "Quantity is free text. Product options are queried from Product Management only."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:212
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:369
+msgid "Queued / Sent"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:124
+msgid "R&D & Manufacturing"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:37
+msgid "Radio"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:107
+msgid "Rate Limit"
+msgstr ""
+
+#: templates/parts/product/relations.php:110
+msgid "Read more"
+msgstr ""
+
+#: templates/parts/knowledge.php:43
+msgid "Read more →"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:210
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:366
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:140
+msgid "Recipient"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:109
+msgid "Recipients *"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:62
+msgid "Recommended 1200 × 630 px. Keep important text away from the edges."
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:44
+msgid "Recommended 1400 × 1100 px; responsive srcset is generated automatically. If empty, the built-in placeholder is used."
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:54
+msgid "Recommended 1920 × 720 px, at least 1600 px wide. Stores the media library Attachment ID. If empty, the built-in placeholder is used until a real photo is selected."
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:66
+msgid "Recommended 750 × 900 px. Falls back to the Desktop Image when empty."
+msgstr ""
+
+#: templates/single-gm_application.php:65
+msgid "Recommended Battery Types"
+msgstr ""
+
+#: templates/single-gm_application.php:76
+msgid "Recommended Voltages"
+msgstr ""
+
+#: templates/parts/content/single.php:65
+msgid "Recommended battery"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:291
+msgid "Recommended battery types"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:167
+msgid "Recommended battery voltages"
+msgstr ""
+
+#: templates/admin/homepage/tabs/advantages.php:34
+msgid "Recommended: 4 items"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:178
+msgid "Redirect"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:187
+#: src/Inquiry/Admin/Pages/SettingsPage.php:101
+msgid "Redirect URL"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:428
+msgid "Redirect URL is required when After Submit is Redirect."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:205
+msgid "Reference Price"
+msgstr ""
+
+#: templates/parts/product/hero.php:42
+msgid "Reference price"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:192
+msgid "Reference price only. No cart, no stock, no checkout."
+msgstr ""
+
+#: src/Inquiry/Frontend/InquiryFrontend.php:262
+#: src/Inquiry/Services/Renderer.php:484
+msgid "Reference:"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:112
+msgid "Related Content"
+msgstr ""
+
+#: templates/single-gm_application.php:89
+#: templates/single-gm_product.php:353
+#: templates/single-gm_service.php:78
+msgid "Related Products"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:417
+msgid "Related product groups"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:188
+#: templates/parts/content/single.php:122
+#: templates/parts/product/related.php:17
+msgid "Related products"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:111
+msgid "Relation"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:304
+#: src/Admin/Content/ContentMetaBoxes.php:335
+#: src/Admin/Content/ContentMetaBoxes.php:381
+#: src/Admin/Content/ContentMetaBoxes.php:644
+#: src/Admin/Product/ProductMetaBoxes.php:307
+#: src/Admin/Product/ProductMetaBoxes.php:339
+#: src/Admin/Product/ProductMetaBoxes.php:389
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:205
+#: src/Admin/ProductGroup/ProductGroupPage.php:468
+#: src/Admin/ProductGroup/ProductGroupPage.php:522
+#: src/Admin/ProductType/ProductTypePage.php:475
+#: src/Admin/ProductType/ProductTypePage.php:495
+#: src/Homepage/HomepageAdmin.php:170
+#: src/Homepage/HomepageAdminFields.php:196
+#: templates/admin/homepage/parts/product-group.php:144
+#: templates/admin/homepage/tabs/applications.php:95
+#: templates/admin/homepage/tabs/certifications.php:96
+msgid "Remove"
+msgstr ""
+
+#: src/Content/PostTypes.php:170
+msgid "Remove featured image"
+msgstr ""
+
+#: templates/admin/homepage/tabs/cta.php:64
+msgid "Rendered by active WordPress theme"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:642
+#: src/Admin/Product/ProductMetaBoxes.php:378
+msgid "Replace"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:202
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:54
+msgid "Replied"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:200
+msgid "Reply-To"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:198
+msgid "Reply-To is not valid."
+msgstr ""
+
+#: templates/single-gm_product.php:39
+msgid "Request Discounts"
+msgstr ""
+
+#: src/Inquiry/Frontend/InquiryFrontend.php:90
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:105
+#: src/Inquiry/Integrations/Elementor/InquiryFormWidget.php:137
+#: src/Inquiry/Services/Renderer.php:75
+#: src/Inquiry/Services/Renderer.php:395
+#: src/Inquiry/Services/Renderer.php:450
+#: templates/parts/cta.php:32
+#: templates/single-gm_product.php:40
+msgid "Request a Quote"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:211
+#: src/Inquiry/Admin/Pages/BuilderPage.php:263
+msgid "Required"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:214
+#: src/Inquiry/Email/EmailDispatcher.php:359
+#: src/Inquiry/Email/EmailTemplateRenderer.php:159
+#: src/Inquiry/Services/FormService.php:220
+msgid "Requirements"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:249
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:399
+msgid "Resend"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:245
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:395
+msgid "Resend this email?"
+msgstr ""
+
+#: src/Inquiry/Admin/InquiryAssets.php:61
+msgid "Resend this email? The action will be recorded."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:199
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:271
+msgid "Reset"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:213
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:242
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:370
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:392
+msgid "Retry"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:130
+msgid "Reusable published forms and shortcodes."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:57
+msgid "Rich text width: the frontend content area is about 1180 px wide (text column about 900 px). Design inline images at 900 px wide or less — larger images will be scaled down."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:510
+msgid "Rich text width: the frontend content area is about 1180 px wide (text column about 900 px). Design inline images at 900 px wide or less, otherwise they will be scaled down."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:481
+msgid "Rich text width: the frontend content area is about 1180 px wide (text column about 900 px). Design inline images at 900 px wide or less."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:119
+msgid "Robots"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:68
+msgid "Robots Index"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:304
+msgid "Rules: up to 3 levels. Parent can be changed, but cycles are rejected. A group that still has products cannot be deleted — move or unassign them first. Products do not inherit their parent group automatically."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:199
+#: src/Admin/Product/ProductMetaBoxes.php:121
+#: src/Admin/ProductGroup/ProductGroupPage.php:541
+msgid "SEO"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:29
+msgid "SEO Settings"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:465
+#: templates/admin/homepage/tabs/seo.php:44
+#: templates/admin/homepage/tabs/seo.php:107
+msgid "SEO Title"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:513
+msgid "SEO for this type page"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:530
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:149
+#: src/Admin/ProductGroup/ProductGroupPage.php:545
+#: src/Admin/ProductType/ProductTypePage.php:515
+msgid "SEO title"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:185
+msgid "SEO 接管"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:34
+msgid "SEO 注意事项："
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:192
+msgid "SEO: Meta Description is required."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:197
+msgid "SEO: Open Graph Image"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:188
+msgid "SEO: SEO Title is required."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:136
+msgid "SMTP"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:148
+msgid "SMTP Configuration"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:151
+msgid "SMTP Host *"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:204
+#: src/Inquiry/Email/SmtpMailer.php:84
+#: src/Inquiry/Email/SmtpMailer.php:119
+msgid "SMTP Host is required."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:178
+msgid "SMTP Password / App Password"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:155
+msgid "SMTP Port *"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:174
+msgid "SMTP Username"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:299
+msgid "SMTP connection succeeded. Now use Send Test Email to verify the account and password."
+msgstr ""
+
+#: src/Inquiry/Email/SmtpMailer.php:150
+msgid "SMTP host could not be resolved to a public IP address."
+msgstr ""
+
+#: src/Inquiry/Email/SmtpMailer.php:155
+msgid "SMTP host must resolve to a public IP address. Internal or reserved addresses are not allowed for connection tests."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:291
+msgid "SMTP is not fully configured. Fill in Host, From Email and Password first."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:113
+msgid "SMTP is required for reliable transactional email. WordPress Default is available as a fallback only."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:162
+msgid "SSL"
+msgstr ""
+
+#: templates/single-gm_product.php:149
+msgid "Sample Price"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:228
+msgid "Sample content"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:167
+#: templates/admin/homepage/page.php:171
+msgid "Save & Preview"
+msgstr ""
+
+#: templates/admin/homepage/page.php:81
+#: templates/admin/homepage/page.php:156
+msgid "Save Changes"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:123
+msgid "Save Form"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:94
+msgid "Save Privacy Settings"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:98
+msgid "Save Rules"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:251
+#: src/Inquiry/Admin/Pages/SettingsPage.php:88
+msgid "Save Settings"
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:186
+msgid "Save URL settings"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:614
+#: src/Admin/Settings/GeneralSettingsPage.php:160
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:572
+msgid "Save group"
+msgstr ""
+
+#: templates/admin/homepage/page.php:96
+msgid "Saved Successfully."
+msgstr ""
+
+#: src/Homepage/HomepageRenderer.php:215
+msgid "Saved version · noindex"
+msgstr ""
+
+#: templates/admin/homepage/page.php:116
+msgid "Saved with warnings"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:179
+msgid "Saved — set a new value to replace"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:108
+msgid "Schema 版本（已安装）"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:104
+msgid "Schema 版本（目标）"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:133
+msgid "Scientist"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:238
+msgid "Search"
+msgstr ""
+
+#: src/Content/PostTypes.php:163
+#: src/Content/Taxonomies.php:104
+msgid "Search %s"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:39
+msgid "Search Engine Metadata"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:152
+msgid "Search and select published products explicitly linked to this group. Up to 4 per tab. Drag rows or use ↑ / ↓ to reorder."
+msgstr ""
+
+#: templates/admin/homepage/page.php:217
+msgid "Search…"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:180
+msgid "Secret is never displayed after saving."
+msgstr ""
+
+#: templates/admin/homepage/tabs/customization.php:34
+#: templates/admin/homepage/tabs/products.php:34
+msgid "Section Copy"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:46
+#: templates/admin/homepage/tabs/certifications.php:47
+#: templates/admin/homepage/tabs/customization.php:47
+#: templates/admin/homepage/tabs/products.php:47
+msgid "Section Description"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:38
+#: templates/admin/homepage/tabs/certifications.php:39
+#: templates/admin/homepage/tabs/customization.php:39
+#: templates/admin/homepage/tabs/products.php:39
+msgid "Section Eyebrow"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:42
+#: templates/admin/homepage/tabs/certifications.php:43
+#: templates/admin/homepage/tabs/customization.php:43
+#: templates/admin/homepage/tabs/factory.php:62
+#: templates/admin/homepage/tabs/products.php:43
+msgid "Section Heading"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:70
+msgid "Section Link URL"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:118
+msgid "Security"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:159
+#: src/Admin/Settings/GeneralSettingsPage.php:74
+#: src/Inquiry/Admin/Pages/BuilderPage.php:57
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:62
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:54
+#: src/Inquiry/Admin/Pages/FormsPage.php:55
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:54
+#: src/Inquiry/Admin/Pages/SettingsPage.php:53
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:55
+#: src/Inquiry/Admin/Pages/TrackingPage.php:53
+msgid "Security check failed."
+msgstr ""
+
+#: src/Inquiry/Frontend/InquiryFrontend.php:237
+msgid "Security check failed. Please refresh the page."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:245
+msgid "Security check failed. Please reload the page and try again."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:152
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:119
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:76
+msgid "Security check failed. Please try again."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:36
+msgid "Select"
+msgstr ""
+
+#: src/Homepage/HomepageAdminFields.php:169
+msgid "Select / Replace Image"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:162
+msgid "Select Applications"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:163
+msgid "Select Certificates"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:154
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:161
+msgid "Select Form"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:63
+msgid "Select Open Graph image"
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:161
+msgid "Select Products"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:294
+msgid "Select all inquiries on this page"
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:66
+msgid "Select archive banner"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:142
+msgid "Select at least one inquiry to delete."
+msgstr ""
+
+#: templates/admin/homepage/parts/customization-item.php:45
+msgid "Select customization image"
+msgstr ""
+
+#: src/Admin/Assets.php:64
+msgid "Select datasheet PDF"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:55
+msgid "Select desktop banner image"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:45
+msgid "Select factory image"
+msgstr ""
+
+#: src/Admin/Assets.php:65
+#: src/Admin/ProductGroup/ProductGroupPage.php:99
+#: src/Admin/ProductType/ProductTypePage.php:72
+msgid "Select file"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:642
+msgid "Select from media library"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:204
+#: src/Admin/ProductGroup/ProductGroupPage.php:467
+#: src/Admin/ProductType/ProductTypePage.php:474
+#: src/Admin/ProductType/ProductTypePage.php:494
+#: src/Homepage/HomepageAdminFields.php:168
+msgid "Select image"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:344
+msgid "Select images"
+msgstr ""
+
+#: templates/admin/homepage/page.php:213
+msgid "Select items"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:521
+msgid "Select media"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:67
+msgid "Select mobile banner image"
+msgstr ""
+
+#: src/Admin/Assets.php:63
+msgid "Select product images"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:175
+msgid "Select products from the Product Management library."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:320
+msgid "Select this inquiry"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:56
+msgid "Selected Applications"
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:57
+msgid "Selected Certificates"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:222
+#: templates/admin/homepage/parts/product-group.php:105
+msgid "Selected Products"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:240
+msgid "Selected products"
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:205
+msgid "Selected products must belong to the chosen Product Type."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:253
+msgid "Send Test Email"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:189
+msgid "Sender Identity"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:109
+msgid "Sending account for admin alerts and customer confirmations."
+msgstr ""
+
+#: src/Inquiry/Frontend/InquiryFrontend.php:196
+msgid "Sending…"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:185
+msgid "Sent"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:224
+msgid "Sent by Inquiry & Forms"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:97
+msgid "Separate rules for the internal team and the customer."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:135
+msgid "Server"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:92
+#: src/Relations/RelationTypes.php:75
+msgid "Service"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:151
+msgid "Service List Page"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:361
+msgid "Service icon"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:178
+msgid "Service items"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:414
+#: src/Admin/Settings/UrlSettingsPage.php:108
+msgid "Services"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:180
+msgid "Set as default"
+msgstr ""
+
+#: src/Content/PostTypes.php:169
+msgid "Set featured image"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:179
+msgid "Set or replace password"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:128
+#: src/Inquiry/Admin/Pages/SettingsPage.php:34
+#: src/Inquiry/Admin/Pages/SettingsPage.php:86
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:83
+#: src/Inquiry/Admin/Pages/SettingsPage.php:71
+msgid "Settings saved."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:136
+msgid "Shield Check"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:245
+msgid "Short inquiry summary"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:477
+#: src/Admin/ProductType/ProductTypePage.php:506
+msgid "Short paragraph shown under the title, above the product list."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:157
+msgid "Shortcode"
+msgstr ""
+
+#: src/Inquiry/Admin/MetaBoxes/FormAssociationMetaBox.php:96
+msgid "Shortcode: %s"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:199
+msgid "Shortcodes: [gm_inquiry_form id=\"123\"] renders inline; [gm_inquiry_popup id=\"123\" button=\"Request a Quote\"] renders a trigger and popup. The standard form is used automatically on pages without an explicit association."
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:150
+msgid "Show \"Powered by GMCELL\" in the admin footer"
+msgstr ""
+
+#: templates/parts/floors.php:52
+msgid "Show all in this section"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:191
+msgid "Show price on frontend"
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:137
+msgid "Show “Request Discounts” and “Download Datasheet” side by side, fixed at the bottom of the screen on phones."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:247
+msgid "Shown above the footer of customer confirmation emails. Basic HTML is allowed (for example a link or a logo)."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:361
+msgid "Shown as icon + name + short description."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:217
+msgid "Shown in the customer email header; default site brand."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:168
+msgid "Shown next to the product title."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:358
+msgid "Shown on the customization/service cards and the service page intro. Keep it to one or two sentences (about 120 characters). Leave empty to fall back to the WordPress excerpt, then the start of the content."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:285
+msgid "Shown on the homepage “Battery Application Solutions” cards, the application list and the application page intro. Keep it to one or two sentences (about 120 characters). Leave empty to fall back to the WordPress excerpt, then the start of the content."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:225
+msgid "Signature"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:134
+msgid "Simple math question (recommended)"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:436
+msgid "Slug"
+msgstr ""
+
+#: templates/admin/homepage/tabs/hero.php:34
+msgid "Small text above the H1. Leave empty to hide it."
+msgstr ""
+
+#: templates/admin/homepage/tabs/products.php:40
+msgid "Small text above the heading, e.g. OUR PRODUCT RANGE. Leave empty to hide it."
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:39
+#: templates/admin/homepage/tabs/certifications.php:40
+#: templates/admin/homepage/tabs/customization.php:40
+msgid "Small text above the heading. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:84
+msgid "Smaller numbers appear first."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:126
+msgid "Smaller numbers appear first. Current depth:"
+msgstr ""
+
+#: src/Inquiry/Frontend/InquiryFrontend.php:198
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:365
+#: src/Admin/ProductType/ProductTypePage.php:333
+#: src/Admin/ProductType/ProductTypePage.php:566
+#: templates/admin/homepage/parts/banner.php:31
+msgid "Sort"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:76
+#: templates/admin/homepage/parts/customization-item.php:74
+#: templates/admin/homepage/parts/product-group.php:100
+#: templates/admin/homepage/parts/simple-item.php:53
+msgid "Sort Order"
+msgstr ""
+
+#: src/Admin/Content/CertificateGroupFields.php:53
+#: src/Admin/Content/CertificateGroupFields.php:74
+#: src/Admin/Content/CertificateGroupFields.php:116
+#: src/Admin/Content/ContentMetaBoxes.php:241
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:82
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:123
+#: src/Admin/ProductGroup/ProductGroupPage.php:510
+msgid "Sort order"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:481
+msgid "Source"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:215
+msgid "Source Page"
+msgstr ""
+
+#: src/Inquiry/Email/EmailDispatcher.php:241
+#: src/Inquiry/Email/EmailTemplateRenderer.php:244
+msgid "Source page"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:205
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:57
+msgid "Spam"
+msgstr ""
+
+#: templates/single-gm_product.php:206
+msgid "Specification"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:597
+msgid "Specification fields"
+msgstr ""
+
+#: templates/single-gm_product.php:62
+msgid "Specifications"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:67
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:139
+#: src/Inquiry/Services/FormService.php:240
+msgid "Standard Inquiry Form"
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:531
+#: src/Admin/ProductType/ProductTypePage.php:584
+#: src/Inquiry/Admin/MetaBoxes/FormAssociationMetaBox.php:81
+msgid "Standard inquiry form (auto)"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:163
+#: src/Admin/Product/ProductMetaBoxes.php:368
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:87
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:130
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:362
+#: src/Admin/ProductGroup/ProductGroupPage.php:450
+#: src/Admin/ProductType/ProductTypePage.php:338
+#: src/Admin/ProductType/ProductTypePage.php:570
+#: src/Inquiry/Admin/Pages/BuilderPage.php:158
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:181
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:211
+#: src/Inquiry/Admin/Pages/FormsPage.php:156
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:242
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:301
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:252
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:368
+#: templates/admin/homepage/parts/banner.php:44
+#: templates/admin/homepage/parts/customization-item.php:78
+#: templates/admin/homepage/parts/product-group.php:160
+#: templates/admin/homepage/parts/simple-item.php:57
+#: templates/admin/homepage/tabs/applications.php:50
+#: templates/admin/homepage/tabs/applications.php:66
+#: templates/admin/homepage/tabs/certifications.php:51
+#: templates/admin/homepage/tabs/certifications.php:67
+#: templates/admin/homepage/tabs/cta.php:55
+msgid "Status"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:247
+msgid "Status & Assignee"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:97
+msgid "Status updated."
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:136
+msgid "Sticky buttons on mobile"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:123
+msgid "Stop tracking immediately after withdrawal"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:129
+msgid "Store raw User-Agent"
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:84
+msgid "Subheading"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:367
+msgid "Subject"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:122
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:144
+msgid "Subject Template"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:95
+msgid "Submission & Spam"
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:64
+msgid "Submission rejected."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:113
+msgid "Submissions allowed per IP in %d minutes."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:191
+msgid "Submit Button Text"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:133
+#: src/Inquiry/Admin/Pages/FormsPage.php:74
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:106
+#: src/Inquiry/Frontend/InquiryFrontend.php:197
+#: src/Inquiry/Services/FormService.php:248
+#: src/Inquiry/Services/FormService.php:449
+#: src/Inquiry/Services/Renderer.php:178
+msgid "Submit Inquiry"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/SettingsPage.php:98
+msgid "Success Behavior"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:177
+#: src/Inquiry/Admin/Pages/BuilderPage.php:183
+#: src/Inquiry/Admin/Pages/SettingsPage.php:100
+msgid "Success Message"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:112
+msgid "Suggested length: 140–160 characters."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:49
+msgid "Suggested length: 140–160 characters. Describe the business naturally; do not stuff keywords."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:108
+msgid "Suggested length: 50–60 characters."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:45
+msgid "Suggested length: 50–60 characters. Actual SERP truncation varies by device."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:283
+#: src/Admin/Content/ContentMetaBoxes.php:356
+msgid "Summary (short description)"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:120
+msgid "Sun"
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:113
+#: src/Admin/Content/EditorMode.php:137
+msgid "Switch to Block editor"
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:114
+#: src/Admin/Content/EditorMode.php:138
+msgid "Switch to Classic editor"
+msgstr ""
+
+#: src/Inquiry/Repositories/NoteRepository.php:74
+msgid "System"
+msgstr ""
+
+#: templates/homepage/sections/hero.php:62
+msgid "TALK TO OUR TEAM"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:161
+msgid "TLS / STARTTLS"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:50
+msgid "Tab"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:92
+msgid "Tab Label"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:76
+#: templates/single-gm_product.php:199
+msgid "Technical Specifications"
+msgstr ""
+
+#: templates/parts/product/specifications.php:18
+msgid "Technical specifications"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:526
+msgid "Technical support button"
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:81
+msgid "Tell us what you need and our team will reply within one business day."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:113
+msgid "Temperature"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:34
+msgid "Tencent Exmail"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:252
+msgid "Test Connection"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:137
+msgid "Test Failed"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:136
+msgid "Test Passed"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:204
+msgid "Test Recipient"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:347
+msgid "Test email sent to %s."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:32
+msgid "Text"
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:35
+msgid "Textarea"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:179
+#: src/Inquiry/Admin/Pages/SettingsPage.php:102
+msgid "Thank You Page"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:185
+#: templates/inquiry/email/customer.php:17
+msgid "Thank You for Your Inquiry!"
+msgstr ""
+
+#: src/Inquiry/Frontend/InquiryFrontend.php:258
+#: src/Inquiry/Services/Renderer.php:483
+#: src/Inquiry/Services/SubmissionService.php:307
+msgid "Thank you — your inquiry has been received."
+msgstr ""
+
+#: src/Inquiry/Services/FormService.php:244
+msgid "Thank you — your inquiry has been received. Our sales team will reply within one business day."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:438
+msgid "The CSV file has no header row."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:419
+msgid "The CSV file is too large (maximum 5 MB)."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:449
+msgid "The CSV file must contain a Title column."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:138
+msgid "The FAQ list is the /faq/ archive and is linked automatically by post type — no page selection is needed. The fields above apply to that page."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:116
+msgid "The built-in banner appears only when no known CMP is present. Accept / Decline is stored in a first-party cookie; unknown consent is never treated as granted."
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:174
+msgid "The content item could not be found."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:518
+msgid "The file could not be uploaded."
+msgstr ""
+
+#: templates/admin/homepage/parts/banner.php:81
+msgid "The first enabled Banner Heading is the only H1 on the homepage. Other banners do not create extra H1 tags."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:130
+msgid "The five list pages are normally Index, Follow."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:85
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:118
+msgid "The form could not be created."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:88
+msgid "The form could not be duplicated."
+msgstr ""
+
+#: src/Homepage/HomepageSettings.php:135
+msgid "The homepage settings could not be saved. Please try again."
+msgstr ""
+
+#: templates/admin/homepage/page.php:105
+msgid "The homepage settings were not saved."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:530
+msgid "The inquiry button is always shown: “Request a Quote”, or “Request Discounts” when the sample price is visible. It opens the inquiry form configured for this product."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:274
+msgid "The inquiry could not be saved. Please try again."
+msgstr ""
+
+#: src/Inquiry/Frontend/InquiryFrontend.php:259
+#: src/Inquiry/Services/Renderer.php:490
+msgid "The inquiry could not be submitted. Please check the required fields and try again."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:77
+msgid "The live homepage is normally Index, Follow; the Preview page is always forced to Noindex."
+msgstr ""
+
+#: src/Admin/Product/ProductListEnhancer.php:171
+msgid "The product to duplicate could not be found."
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:138
+msgid "The schema version was not advanced, so the upgrade will be retried on the next admin request. Fix the reported error first."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:185
+msgid "The type decides which specification fields are available."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:491
+msgid "The uploaded file exceeds the %d MB limit."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:72
+msgid "The verification answer is incorrect. Please try again."
+msgstr ""
+
+#: templates/admin/homepage/tabs/cta.php:62
+msgid "Theme Footer (not managed here)"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:466
+msgid "These become manual relations on the product side. Removing one here also removes it from the product."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:94
+msgid "These settings control the title, meta description, canonical and robots tags of the five list pages. Leave a field blank to use the automatic value shown as placeholder."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:132
+msgid "This email cannot be resent."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:122
+msgid "This email cannot be retried."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:119
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:129
+msgid "This email does not belong to the current inquiry."
+msgstr ""
+
+#: src/Inquiry/Admin/InquiryAssets.php:64
+msgid "This field is required."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:110
+msgid "This form has submissions and cannot be deleted. Disable it instead."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:51
+msgid "This form is not available."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:185
+msgid "This group has %d product(s). Move or unassign them before deleting."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:138
+msgid "This inquiry could not be deleted."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:326
+msgid "This is a test email from Inquiry & Forms."
+msgstr ""
+
+#: src/Homepage/HomepagePreview.php:134
+msgid "This preview link is invalid or has expired. Please open Preview again from the Homepage settings page."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:280
+msgid "This type is used by %d product(s). Move them to another type first, or deactivate the type."
+msgstr ""
+
+#: templates/admin/homepage/parts/simple-item.php:41
+msgid "Title"
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:149
+msgid "Too many files in one submission."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:79
+msgid "Too many submissions. Please wait a few minutes and try again."
+msgstr ""
+
+#: src/Inquiry/Tracking/Tracking.php:65
+msgid "Too many tracking events. Please try again later."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupPage.php:324
+msgid "Top level"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:160
+msgid "Track each queued message independently."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:34
+#: src/Inquiry/Admin/Pages/TrackingPage.php:92
+msgid "Tracking & Privacy"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:127
+msgid "Tracking & Retention"
+msgstr ""
+
+#: src/Inquiry/Tracking/Tracker.php:51
+msgid "Tracking consent is required."
+msgstr ""
+
+#: src/Inquiry/Tracking/Tracker.php:55
+msgid "Tracking is disabled."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:99
+msgid "Truck"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:210
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:209
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:365
+msgid "Type"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:266
+msgid "Type activated."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:254
+msgid "Type and fields saved."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:267
+msgid "Type deactivated. Existing products keep their data."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:288
+msgid "Type deleted."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:445
+msgid "Type key"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:429
+msgid "Type name"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:172
+msgid "Type name is required."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:220
+msgid "Type “%s” created with its fields."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:537
+msgid "URL"
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:63
+#: src/Admin/Settings/UrlSettingsPage.php:64
+#: src/Admin/Settings/UrlSettingsPage.php:113
+msgid "URL Settings"
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:130
+msgid "URL bases"
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:96
+msgid "URL settings saved. Rewrite rules will be refreshed automatically."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:102
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:267
+msgid "Unassigned"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:122
+msgid "Unknown consent means no consent"
+msgstr ""
+
+#: src/Inquiry/Tracking/Tracker.php:45
+msgid "Unknown event type."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:164
+#: templates/admin/homepage/page.php:77
+msgid "Unsaved changes"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/FormsPage.php:68
+msgid "Untitled Form"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:273
+msgid "Update Assignee"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:259
+msgid "Update Status"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:183
+msgid "Upload a CSV exported from this page (or the sample). Rows with an existing ID are updated; rows without an ID are created as drafts."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:150
+msgid "Use Google Tag Manager or gtag with Consent Mode v2; map gm_inquiry_submitted to a Google Ads conversion action and a GA4 lead event."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TemplatesPage.php:144
+msgid "Use Template"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:208
+msgid "Use a verified domain sender. Configure SPF, DKIM and DMARC at your DNS/mail provider; this module cannot modify DNS automatically."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:45
+msgid "Use an App Password; normal Google account passwords will be rejected."
+msgstr ""
+
+#: src/Content/PostTypes.php:171
+msgid "Use as featured image"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:38
+msgid "Use the full mailbox address and its client-specific password."
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:31
+msgid "Use the full mailbox address as username and a client authorization code as password. If the connection fails, choose Custom SMTP and try smtp.qiye.163.com."
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:509
+msgid "Used as the prefix of the five product information modules. Example: 9V Alkaline Battery → “9V Alkaline Battery Technical Specifications”. Leave empty to use brand + product type + model."
+msgstr ""
+
+#: src/Admin/Settings/GeneralSettingsPage.php:125
+msgid "Used by the Contact Us button in the bottom CTA band on every GM page and as the no-JS fallback of every inquiry trigger. Accepts a full URL or a site-relative path. Leave empty to link to /contact-us/."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:222
+msgid "Used by the “Visit Website” button and the email footer. Leave empty to use the site URL."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:152
+msgid "Used only when no SEO plugin takes over."
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:112
+msgid "Used to group questions on the FAQ archive page."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:88
+msgid "User"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:87
+msgid "Users"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:53
+msgid "Usually leave blank. Only enter a complete canonical URL when explicitly required."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:116
+msgid "Usually leave blank. Only enter a complete https:// URL when required."
+msgstr ""
+
+#: templates/homepage/sections/products.php:60
+msgid "VIEW DETAILS"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:261
+msgid "Value"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/NotificationsPage.php:159
+msgid "Variables are whitelisted and escaped on output. Customer emails never include internal notes, assignee, IP or the internal visitor journey."
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:141
+msgid "Verification"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:366
+msgid "Version"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailLogsPage.php:255
+msgid "View"
+msgstr ""
+
+#: src/Content/PostTypes.php:161
+#: src/Content/PostTypes.php:162
+msgid "View %s"
+msgstr ""
+
+#: templates/single-gm_certificate.php:76
+msgid "View / Download PDF"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:653
+#: templates/admin/homepage/tabs/certifications.php:108
+msgid "View All Certifications"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:389
+#: src/Homepage/HomepageData.php:407
+#: templates/admin/homepage/parts/product-group.php:97
+msgid "View All Products"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:96
+#: templates/admin/homepage/tabs/certifications.php:107
+msgid "View All Text"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:155
+msgid "View All URL"
+msgstr ""
+
+#: templates/single-gm_application.php:98
+#: templates/single-gm_certificate.php:98
+#: templates/single-gm_product.php:362
+#: templates/single-gm_service.php:87
+msgid "View Product →"
+msgstr ""
+
+#: templates/parts/cards.php:32
+#: templates/parts/floors.php:44
+msgid "View details →"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:263
+msgid "View site"
+msgstr ""
+
+#: src/SEO/SEOContext.php:216
+msgid "View technical specifications, datasheet and certifications."
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:189
+#: templates/inquiry/email/customer.php:21
+msgid "Visit Website"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiryDetailPage.php:278
+msgid "Visitor Journey"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:110
+msgid "Voltage"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:115
+msgid "Watch"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/TrackingPage.php:120
+#: src/Inquiry/Frontend/InquiryFrontend.php:204
+msgid "We use analytics cookies to understand how visitors use this site. You can accept or decline."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:220
+msgid "Website URL (email)"
+msgstr ""
+
+#: src/Inquiry/Services/MathCaptcha.php:56
+msgid "What is %1$d + %2$d?"
+msgstr ""
+
+#: src/Inquiry/Services/MathCaptcha.php:48
+msgid "What is %1$d − %2$d?"
+msgstr ""
+
+#: templates/parts/content/single.php:87
+msgid "What we can customize"
+msgstr ""
+
+#: src/Homepage/HomepageData.php:404
+#: templates/admin/homepage/tabs/products.php:23
+#: templates/admin/homepage/tabs/seo.php:153
+msgid "Wholesale Battery Products"
+msgstr ""
+
+#: templates/homepage/sections/hero.php:65
+msgid "Wholesale Supply"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/BuilderPage.php:286
+msgid "Width"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:64
+msgid "WordPress"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:137
+msgid "WordPress Default (wp_mail)"
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/EmailSettingsPage.php:272
+msgid "WordPress Default relies on the host mail configuration. Delivery and spam placement are outside this plugin’s control."
+msgstr ""
+
+#: src/Core/Environment.php:116
+msgid "WordPress 版本过低：当前 %1$s，最低要求 %2$s。"
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:139
+msgid "Wrench"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:259
+msgid "YYYY-MM-DD"
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:91
+#: src/Admin/ProductGroup/ProductGroupPage.php:119
+#: src/Admin/ProductType/ProductTypePage.php:110
+#: src/Admin/Settings/GeneralSettingsPage.php:65
+#: src/Admin/Settings/UrlSettingsPage.php:76
+#: src/Homepage/HomepageAdmin.php:194
+#: src/Inquiry/Admin/BasePage.php:36
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: src/Admin/Content/EditorMode.php:178
+msgid "You do not have permission to change this editor."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:128
+msgid "You do not have permission to delete inquiries."
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:159
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: src/Admin/Product/ProductListEnhancer.php:175
+msgid "You do not have permission to duplicate this product."
+msgstr ""
+
+#: src/Inquiry/Admin/Pages/InquiriesPage.php:56
+msgid "You do not have permission to export inquiries."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:293
+#: src/Admin/Product/ProductImportExport.php:368
+msgid "You do not have permission to export products."
+msgstr ""
+
+#: src/Admin/Product/ProductImportExport.php:401
+msgid "You do not have permission to import products."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:96
+msgid "You have reached the daily limit of %d inquiries. Please contact us directly for further requests."
+msgstr ""
+
+#: src/Homepage/HomepageAdmin.php:169
+#: templates/admin/homepage/page.php:169
+msgid "You have unsaved changes. Preview the saved version, or save first and then preview."
+msgstr ""
+
+#: src/Inquiry/Services/Renderer.php:172
+msgid "Your information is only used to respond to this inquiry."
+msgstr ""
+
+#: src/Inquiry/Services/SubmissionService.php:60
+msgid "Your session has expired. Please refresh the page and try again."
+msgstr ""
+
+#: src/Homepage/HomepageIcons.php:109
+msgid "Zap"
+msgstr ""
+
+#: src/Inquiry/Email/MailSettings.php:335
+msgid "[%s] Inquiry test email"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:452
+msgid "auto from name"
+msgstr ""
+
+#: src/Homepage/HomepageAdminFields.php:218
+msgid "battery (default)"
+msgstr ""
+
+#: src/Inquiry/Email/EmailTemplateRenderer.php:247
+msgid "company contact identity"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:506
+msgid "e.g. 9V Alkaline Battery"
+msgstr ""
+
+#: src/Admin/ProductType/ProductTypePage.php:438
+msgid "e.g. Ni-MH Battery"
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:544
+msgid "e.g. en, zh-CN"
+msgstr ""
+
+#: src/Admin/Product/ProductMetaBoxes.php:201
+msgid "e.g. en, zh-CN. Managed by this plugin."
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:75
+msgid "inactive"
+msgstr ""
+
+#: src/Admin/Settings/UrlSettingsPage.php:131
+msgid "lowercase letters, numbers, hyphens"
+msgstr ""
+
+#: src/Integrations/Elementor/DynamicTags/ProductFieldTag.php:71
+msgid "model, title, short_desc, price or any specification field key (e.g. nominal_voltage)."
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:57
+#: templates/admin/homepage/tabs/certifications.php:58
+msgid "selected"
+msgstr ""
+
+#: src/Inquiry/Email/WpMailer.php:98
+msgid "wp_mail() returned false. Check the hosting mail configuration."
+msgstr ""
+
+#: src/Admin/ProductGroup/ProductGroupAdmin.php:175
+msgid "— None —"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:68
+msgid "— Select Product Group —"
+msgstr ""
+
+#: src/Fields/FieldRenderer.php:62
+msgid "— Select —"
+msgstr ""
+
+#: src/Services/ProductGroupValidator.php:162
+msgid "— Top level (no parent) —"
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:278
+msgid "“%1$s” is no longer explicitly linked to %2$s and will be skipped."
+msgstr ""
+
+#: src/Homepage/HomepageValidator.php:269
+msgid "“%1$s” is not published and will be hidden from %2$s."
+msgstr ""
+
+#: src/Fields/FieldValidator.php:74
+msgid "「%1$s」的值必须是以下选项之一：%2$s。"
+msgstr ""
+
+#: src/Fields/FieldValidator.php:87
+msgid "「%1$s」超过最大长度 %2$d。"
+msgstr ""
+
+#: src/Fields/FieldValidator.php:49
+msgid "「%s」为必填项。"
+msgstr ""
+
+#: src/Fields/FieldValidator.php:62
+msgid "「%s」必须是数字。"
+msgstr ""
+
+#: src/Services/URLService.php:527
+msgid "「%s」是 WordPress 保留路径。"
+msgstr ""
+
+#: src/Fields/FieldDefinitionManager.php:173
+#: src/Fields/FieldDefinitionManager.php:246
+msgid "不支持的字段类型。"
+msgstr ""
+
+#: src/Services/ProductGroupValidator.php:112
+msgid "不能把分组挂到自己的子级下面，会形成循环层级。"
+msgstr ""
+
+#: src/Services/ProductGroupValidator.php:102
+msgid "不能把分组设为自己的父级。"
+msgstr ""
+
+#: src/Services/URLService.php:545
+msgid "与 %1$s 使用了同一路径「%2$s」。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:173
+msgid "产品 URL Base"
+msgstr ""
+
+#: src/Services/ProductService.php:96
+msgid "产品不存在或不是产品类型。"
+msgstr ""
+
+#: src/Services/ProductTypeService.php:78
+msgid "产品不存在或类型不匹配。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:35
+msgid "仅展示真实持有、已发布且启用的证书，并确认其适用产品/范围。最多建议 8 项。首页读取 Certificate Icon、Name、Permalink；不复制证书字段。证书图标建议透明 PNG / SVG，视觉尺寸约 96 × 96 px。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:28
+msgid "从 Product Management → Applications 中选择已发布应用。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:29
+msgid "从 Product Management → Certificates 中选择首页精选证书。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:47
+msgid "企业官网内容管理插件：统一管理产品、分组、应用、证书、服务、FAQ 与 Homepage 首页主体内容；不依赖 WooCommerce、Elementor、任何 SEO 或多语言插件。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:31
+msgid "你没有权限访问此页面。"
+msgstr ""
+
+#: src/Admin/Knowledge/KnowledgeMetaBox.php:105
+msgid "关联产品分组"
+msgstr ""
+
+#: src/Admin/Knowledge/KnowledgeMetaBox.php:90
+msgid "关联产品类型"
+msgstr ""
+
+#: src/Services/RelationsService.php:568
+msgid "关联来源必须是产品。"
+msgstr ""
+
+#: src/Services/AbstractContentService.php:178
+msgid "内容对象不存在或类型不匹配。"
+msgstr ""
+
+#: src/Services/ProductGroupService.php:131
+#: src/Services/ProductGroupService.php:226
+msgid "分组不存在。"
+msgstr ""
+
+#: src/Services/ProductGroupService.php:108
+msgid "分组创建失败。"
+msgstr ""
+
+#: src/Services/ProductGroupService.php:80
+#: src/Services/ProductGroupService.php:140
+msgid "分组名称不能为空。"
+msgstr ""
+
+#: src/Services/ProductGroupValidator.php:82
+msgid "分组最多 %d 级；该父级已经处于最深层，不能再添加子级。"
+msgstr ""
+
+#: src/Services/ProductService.php:119
+msgid "切换 Product Type 会使部分已填参数不再显示，请确认后再保存。"
+msgstr ""
+
+#: src/Services/ProductTypeService.php:198
+msgid "切换到该 Product Type 会使部分已填参数不再显示，需要管理员确认后才能继续。"
+msgstr ""
+
+#: src/Services/ProductService.php:132
+msgid "动态参数校验未通过。"
+msgstr ""
+
+#: src/Admin/Knowledge/KnowledgeMetaBox.php:87
+msgid "勾选本文关联的产品类型 / 产品分组。被关联的文章会自动出现在对应「类型页」「分类页」底部的知识科普区块。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/customization.php:24
+msgid "四组独立图文内容，后台自定义，不调用 GM Service。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/customization.php:29
+msgid "图片建议："
+msgstr ""
+
+#: src/Fields/FieldDefinitionManager.php:228
+msgid "字段 Key 一经创建不可修改，值是按 Key 存储的；确需改 Key 必须走数据迁移。"
+msgstr ""
+
+#: src/Fields/FieldDefinitionManager.php:153
+msgid "字段 Key 只能包含小写字母、数字与下划线，长度不超过 64。"
+msgstr ""
+
+#: src/Fields/FieldDefinitionManager.php:162
+msgid "字段「%s」已存在。"
+msgstr ""
+
+#: src/Fields/FieldDefinitionManager.php:222
+#: src/Fields/FieldDefinitionManager.php:371
+msgid "字段不存在。"
+msgstr ""
+
+#: src/Fields/FieldDefinitionManager.php:180
+#: src/Fields/FieldDefinitionManager.php:236
+msgid "字段名称不能为空。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:117
+msgid "安装时间"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:24
+msgid "工厂主图 + 四项制造与质量能力。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:150
+msgid "已加载模块"
+msgstr ""
+
+#: src/Services/URLService.php:652
+msgid "已存在指向「%s」的重写规则，可能来自其他插件。"
+msgstr ""
+
+#: src/Fields/FieldDefinitionManager.php:394
+msgid "已有 %d 个产品填写过该字段，禁止删除，请改为停用。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:28
+msgid "布局："
+msgstr ""
+
+#: templates/admin/homepage/tabs/other.php:46
+msgid "建议 1920 × 640 px；有图时覆盖默认纯色 Hero，无图时保持原样式。标题与描述显示在图片上，请避免把文字直接做进图片。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/hero.php:29
+msgid "建议 Desktop 1920 × 720 px（约 8:3），Mobile 750 × 900 px（5:6）；使用 WebP/AVIF，单张尽量 ≤ 350 KB。图片中不要烘焙标题文字。第一张 Banner 的 Heading 将作为首页唯一 H1。至少需要 1 张有效 Banner。"
+msgstr ""
+
+#: src/Core/Environment.php:147
+msgid "建议安装 PHP 扩展以启用全部能力：%s（缺失时功能会退化，但不影响运行）。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:112
+msgid "待升级"
+msgstr ""
+
+#: src/Services/ProductService.php:104
+msgid "必须选择 Product Type。"
+msgstr ""
+
+#: templates/admin/homepage/page.php:89
+msgid "所有 Tab 共用同一份配置。切换 Tab 不会自动保存；请在编辑完成后点击页面顶部或底部的 <b>Save Changes</b>。Preview 将提示选择预览已保存版本或先保存再预览。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/products.php:24
+msgid "按 Product Group 建立首页产品 Tab，每组最多精选 4 个产品。"
+msgstr ""
+
+#: src/Admin/Knowledge/KnowledgeMetaBox.php:124
+msgid "排序权重"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:83
+msgid "提示"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:100
+msgid "插件版本"
+msgstr ""
+
+#: src/Admin/Knowledge/KnowledgeMetaBox.php:126
+msgid "数值越大越靠前（可填负数压到后面）；相同权重按发布时间从新到旧。默认 0。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/products.php:30
+msgid "数据源必须是 Product Group，不是 Product Type。产品候选只允许显示明确关联当前 Group 的已发布产品；不继承父级分组。每组最多 4 个产品；无有效产品的 Tab 前端自动隐藏。产品卡不显示价格。"
+msgstr ""
+
+#: src/Services/CertificateService.php:61
+msgid "日期格式不正确，应为 YYYY-MM-DD。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:205
+msgid "时间"
+msgstr ""
+
+#: templates/admin/homepage/tabs/advantages.php:28
+msgid "显示规则："
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:200
+msgid "暂无日志。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:154
+msgid "暂无模块。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:68
+msgid "最低要求"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:196
+msgid "最多保留 200 条"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:34
+msgid "最多建议 8 项。这里只保存 Application ID 与排序，不复制应用内容。前端自动读取图标、标题、短描述和 Permalink；对象被删除、草稿或停用时自动跳过。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:122
+msgid "最近一次升级失败"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:195
+msgid "最近日志"
+msgstr ""
+
+#: src/Services/ProductTypeService.php:137
+msgid "有 %d 个字段的值将继续保留在数据库中，但不再显示在该产品的参数模板里。"
+msgstr ""
+
+#: src/Services/CertificateService.php:70
+msgid "有效期早于颁发日期。"
+msgstr ""
+
+#: src/Services/RelationsService.php:562
+msgid "未知的关系类型。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/cta.php:29
+msgid "本页面只管理 CTA，不提供重复的 Footer Logo、Footer 菜单、公司信息或版权设置。Footer 统一由当前 WordPress 主题管理和渲染。"
+msgstr ""
+
+#: src/Services/AbstractContentService.php:184
+msgid "校验未通过。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/hero.php:28
+msgid "模块注意事项："
+msgstr ""
+
+#: templates/admin/homepage/tabs/customization.php:30
+msgid "每组使用 4:3 横图，建议 1200 × 900 px；统一视觉风格。Alt Text 必填。默认 4 组：Battery Pack Customization、Electrical Customization、Battery Design & Specifications、Branding & Packaging。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:207
+msgid "消息"
+msgstr ""
+
+#: src/Services/ProductGroupValidator.php:61
+msgid "父级分组不存在。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:94
+msgid "版本"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:72
+msgid "环境检查"
+msgstr ""
+
+#: src/Services/ProductTypeService.php:82
+msgid "目标 Product Type 不存在。"
+msgstr ""
+
+#: src/Services/ProductTypeService.php:86
+msgid "目标 Product Type 已停用。"
+msgstr ""
+
+#: src/Services/RelationsService.php:574
+msgid "目标对象不存在。"
+msgstr ""
+
+#: src/Services/RelationsService.php:584
+msgid "目标对象类型不匹配：期望 %1$s，实际 %2$s。"
+msgstr ""
+
+#: src/Admin/Knowledge/KnowledgeMetaBox.php:61
+msgid "知识科普关联（GM）"
+msgstr ""
+
+#: templates/admin/homepage/tabs/hero.php:23
+msgid "管理首页首屏轮播，最多 6 张启用 Banner。"
+msgstr ""
+
+#: src/Fields/ProductTypeRegistry.php:167
+#: src/Fields/ProductTypeRegistry.php:247
+msgid "类型名称不能为空。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:206
+msgid "级别"
+msgstr ""
+
+#: templates/admin/homepage/page.php:86
+msgid "统一保存机制："
+msgstr ""
+
+#: src/Core/Environment.php:127
+msgid "缺少必需的 PHP 扩展：%s。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:35
+msgid "若网站已启用 SEO 插件，应明确唯一输出来源，避免重复 Title、Description、Canonical 或 Schema。默认 Canonical 使用首页规范 URL。首页 Schema 包含 Organization、WebSite、WebPage；不得虚构价格、库存、Offer、评分。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:167
+msgid "设置快照"
+msgstr ""
+
+#: src/Services/DynamicFieldService.php:94
+msgid "该 Product Type 已停用，不能再用于新产品。"
+msgstr ""
+
+#: src/Services/ProductGroupService.php:232
+msgid "该分组下还有产品，不能直接删除。请先把产品移到其他分组，或把分组改为停用。"
+msgstr ""
+
+#: src/Services/ProductGroupService.php:241
+msgid "该分组下还有子分组，不能直接删除。请先处理子分组。"
+msgstr ""
+
+#: src/Fields/FieldDefinitionManager.php:381
+msgid "该字段已被这些 Product Type 的模板引用：%s。请先从模板中移除，或改为停用。"
+msgstr ""
+
+#: src/Fields/ProductTypeRegistry.php:484
+msgid "该类型仍被 %d 个产品使用，不能删除；可以改为停用。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:177
+msgid "语言模式"
+msgstr ""
+
+#: src/Services/URLService.php:596
+msgid "路径「%1$s」已被内容类型 %2$s 使用。"
+msgstr ""
+
+#: src/Services/URLService.php:618
+msgid "路径「%1$s」已被分类法 %2$s 使用。"
+msgstr ""
+
+#: src/Services/URLService.php:571
+msgid "路径「%1$s」已被现有内容（ID %2$d）占用。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:54
+msgid "运行环境"
+msgstr ""
+
+#: src/Core/Activator.php:31
+msgid "运行环境不满足要求，插件未启用。"
+msgstr ""
+
+#: src/Admin/Knowledge/KnowledgeMetaBox.php:107
+msgid "还没有产品分组。"
+msgstr ""
+
+#: src/Admin/Knowledge/KnowledgeMetaBox.php:92
+msgid "还没有产品类型。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:33
+msgid "选择限制："
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:75
+msgid "通过"
+msgstr ""
+
+#: templates/admin/homepage/tabs/products.php:29
+msgid "重要关联规则："
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:34
+msgid "重要："
+msgstr ""
+
+#: src/Admin/Content/ContentMetaBoxes.php:401
+msgid "题 = 标题，答案 = 正文或摘要。Answer: use the title for the question, and either the content editor or the excerpt field for the answer. Only the question and answer are shown on the frontend — FAQ has no detail page."
+msgstr ""
+
+#: templates/admin/homepage/tabs/seo.php:30
+msgid "首页 SEO 元数据与索引控制。"
+msgstr ""
+
+#: templates/admin/homepage/tabs/cta.php:24
+msgid "首页底部 CTA 区域。Footer 继续使用 WordPress 当前主题输出。"
+msgstr ""
+
+#: src/Admin/Pages/StatusPage.php:181
+msgid "默认语言"
+msgstr ""
+
+#: src/Services/ProductTypeService.php:143
+msgid "（未设置）"
+msgstr ""
+
+#: templates/admin/homepage/tabs/advantages.php:25
+msgid "＋ Add Advantage"
+msgstr ""
+
+#: templates/admin/homepage/tabs/hero.php:25
+msgid "＋ Add Banner"
+msgstr ""
+
+#: templates/admin/homepage/tabs/factory.php:79
+msgid "＋ Add Capability"
+msgstr ""
+
+#: templates/admin/homepage/tabs/customization.php:26
+msgid "＋ Add Customization Item"
+msgstr ""
+
+#: templates/admin/homepage/tabs/products.php:26
+msgid "＋ Add Product Group Tab"
+msgstr ""
+
+#: templates/admin/homepage/tabs/applications.php:30
+msgid "＋ Select Applications"
+msgstr ""
+
+#: templates/admin/homepage/tabs/certifications.php:31
+msgid "＋ Select Certificates"
+msgstr ""
+
+#: templates/admin/homepage/parts/product-group.php:151
+msgid "＋ Select Products"
+msgstr ""
+

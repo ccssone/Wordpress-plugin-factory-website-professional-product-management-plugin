@@ -1,0 +1,500 @@
+/**
+ * Inquiry & Forms — 后台样式。
+ *
+ * 视觉基准：readme/inqury/Your Brand_GM_Inquiry_Forms_V1.0_Admin_UI_Prototype_Updated.html
+ * 全部限定在 .gm-inq 内，避免污染其他 wp-admin 页面。
+ * 外壳沿用 WordPress 原生后台，内容区 1:1 复刻原型。
+ */
+
+#wpbody-content .gm-inq.wrap {
+	margin: 0;
+}
+
+.gm-inq {
+	--navy: #173b5e;
+	--blue: #276b9a;
+	--bg: #f3f6f8;
+	--line: #dce3e9;
+	--muted: #687785;
+	background: var(--bg);
+	min-height: calc(100vh - 32px);
+	padding: 25px clamp(14px, 3vw, 40px) 60px;
+	color: #243342;
+	font: 14px/1.5 Arial, Helvetica, sans-serif;
+	max-width: none;
+	box-sizing: border-box;
+}
+
+.gm-inq *,
+.gm-inq *::before,
+.gm-inq *::after {
+	box-sizing: border-box;
+}
+
+.gm-inq h1,
+.gm-inq h2,
+.gm-inq h3 {
+	font-family: inherit;
+}
+
+.gm-inq .head {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 15px;
+	margin-bottom: 18px;
+	max-width: 1250px;
+}
+
+.gm-inq .head h1 {
+	margin: 0;
+	color: var(--navy);
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 1.3;
+	padding: 0;
+}
+
+.gm-inq .muted {
+	color: var(--muted);
+}
+
+.gm-inq > p > a {
+	text-decoration: none;
+}
+
+.gm-inq .panel {
+	background: #fff;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	padding: 18px;
+	margin: 14px 0;
+	max-width: 1250px;
+}
+
+.gm-inq .panel h2 {
+	font-size: 16px;
+	color: var(--navy);
+	margin: 0 0 14px;
+	font-weight: 700;
+}
+
+.gm-inq .panel p {
+	margin: 0 0 10px;
+}
+
+.gm-inq .grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.gm-inq .field label {
+	display: block;
+	font-weight: bold;
+	margin-bottom: 5px;
+	color: #243342;
+}
+
+.gm-inq .field input,
+.gm-inq .field select,
+.gm-inq .field textarea {
+	width: 100%;
+	border: 1px solid #cbd5de;
+	border-radius: 5px;
+	padding: 9px;
+	font: inherit;
+	background: #fff;
+	box-shadow: none;
+	min-height: 0;
+	line-height: 1.5;
+	color: #243342;
+}
+
+.gm-inq .field input:focus,
+.gm-inq .field select:focus,
+.gm-inq .field textarea:focus {
+	outline: 2px solid rgba(39, 107, 154, 0.25);
+	outline-offset: 0;
+	border-color: var(--blue);
+	box-shadow: none;
+}
+
+.gm-inq .field input[readonly] {
+	background: #f6f8fa;
+	color: var(--muted);
+}
+
+.gm-inq .field textarea {
+	min-height: 85px;
+}
+
+.gm-inq .field input[type="checkbox"],
+.gm-inq .field input[type="radio"],
+.gm-inq .check input[type="checkbox"],
+.gm-inq .check input[type="radio"] {
+	width: auto;
+	min-height: 0;
+	margin: 0;
+}
+
+.gm-inq .help,
+.gm-inq .field__help {
+	color: var(--muted);
+	font-size: 11px;
+	margin-top: 4px;
+}
+
+.gm-inq .btn {
+	display: inline-block;
+	border: 1px solid #cbd5de;
+	background: #fff;
+	padding: 9px 12px;
+	border-radius: 5px;
+	cursor: pointer;
+	font-weight: bold;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #243342;
+	text-decoration: none;
+	box-shadow: none;
+	min-height: 0;
+	height: auto;
+}
+
+.gm-inq .btn:hover {
+	border-color: var(--blue);
+	color: var(--blue);
+	background: #fff;
+}
+
+.gm-inq .btn.primary {
+	background: var(--blue);
+	color: #fff;
+	border-color: var(--blue);
+}
+
+.gm-inq .btn.primary:hover {
+	background: #1f5a83;
+	color: #fff;
+}
+
+.gm-inq .btn.danger {
+	border-color: #d63638;
+	color: #d63638;
+	background: #fff;
+}
+
+.gm-inq .btn.danger:hover {
+	border-color: #b32d2e;
+	color: #fff;
+	background: #b32d2e;
+}
+
+.gm-inq .gm-inq-bulk-bar {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-bottom: 10px;
+}
+
+.gm-inq .actions {
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.gm-inq .notice {
+	background: #edf5fa;
+	border-left: 4px solid var(--blue);
+	padding: 11px;
+	margin: 12px 0;
+	border-radius: 0;
+	box-shadow: none;
+	max-width: 1250px;
+}
+
+.gm-inq .notice p {
+	margin: 0;
+	font-size: 13px;
+}
+
+.gm-inq .notice.warn {
+	background: #fff4e4;
+	border-left-color: #bd781f;
+}
+
+.gm-inq .notice.is-success {
+	background: #e5f4ec;
+	border-left-color: #176844;
+}
+
+.gm-inq .notice.is-error {
+	background: #fbeaea;
+	border-left-color: #c0392b;
+}
+
+/* 页内信息条：不用 .notice，避免被 WordPress 的后台通知脚本搬到标题下方。 */
+.gm-inq .gm-inq-note {
+	background: #edf5fa;
+	border-left: 4px solid var(--blue);
+	padding: 11px;
+	margin: 12px 0;
+	font-size: 13px;
+}
+
+.gm-inq .gm-inq-note.warn {
+	background: #fff4e4;
+	border-left-color: #bd781f;
+}
+
+.gm-inq .gm-inq-note.is-error {
+	background: #fbeaea;
+	border-left-color: #c0392b;
+}
+
+.gm-inq .tag {
+	display: inline-block;
+	background: #edf2f6;
+	padding: 3px 8px;
+	border-radius: 20px;
+	font-size: 11px;
+	line-height: 1.5;
+	color: #3d4d5c;
+}
+
+.gm-inq .tag.ok {
+	background: #e5f4ec;
+	color: #176844;
+}
+
+.gm-inq .table {
+	width: 100%;
+	border-collapse: collapse;
+	background: transparent;
+	border: 0;
+}
+
+.gm-inq .table th,
+.gm-inq .table td {
+	padding: 10px;
+	border-bottom: 1px solid #e8edf1;
+	text-align: left;
+	font-size: 12px;
+	vertical-align: top;
+	color: #243342;
+}
+
+.gm-inq .table th {
+	background: #f8fafb;
+	color: #566a7a;
+	font-weight: 700;
+}
+
+.gm-inq .table tr:last-child td {
+	border-bottom: 0;
+}
+
+.gm-inq .table code {
+	background: #f3f6f8;
+	padding: 2px 6px;
+	border-radius: 4px;
+	font-size: 11px;
+}
+
+.gm-inq .check {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	margin: 8px 0;
+}
+
+.gm-inq .check input {
+	width: auto;
+}
+
+.gm-inq .stats {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 10px;
+	max-width: 1250px;
+}
+
+.gm-inq .stat {
+	background: #fff;
+	border: 1px solid var(--line);
+	border-radius: 7px;
+	padding: 12px;
+}
+
+.gm-inq .stat b {
+	display: block;
+	font-size: 21px;
+	color: var(--navy);
+	line-height: 1.3;
+}
+
+.gm-inq .foot {
+	font-size: 11px;
+	color: #778794;
+	margin-top: 20px;
+	max-width: 1250px;
+}
+
+/* ── 询盘列表 / 详情 ─────────────────────────────────── */
+
+.gm-inq-pagination {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	margin: 16px 0 0;
+	max-width: 1250px;
+}
+
+.gm-inq-pagination a {
+	display: inline-block;
+	min-width: 30px;
+	text-align: center;
+	padding: 4px 8px;
+	border: 1px solid var(--line);
+	border-radius: 5px;
+	background: #fff;
+	color: var(--blue);
+	text-decoration: none;
+	font-size: 12px;
+}
+
+.gm-inq-pagination a.is-current {
+	background: var(--blue);
+	border-color: var(--blue);
+	color: #fff;
+}
+
+.gm-inq-events,
+.gm-inq-notes {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.gm-inq-events li {
+	padding: 6px 0;
+	border-bottom: 1px dashed #e8edf1;
+	font-size: 12px;
+	word-break: break-word;
+}
+
+.gm-inq-notes__item {
+	padding: 10px 0;
+	border-bottom: 1px dashed #e8edf1;
+	font-size: 13px;
+}
+
+.gm-inq-notes__meta {
+	display: flex;
+	gap: 10px;
+	align-items: baseline;
+	margin-bottom: 3px;
+	font-size: 12px;
+}
+
+.gm-inq-notes__item.is-system,
+.gm-inq-notes__item.is-email {
+	color: var(--muted);
+}
+
+/* ── 表单列表 / 构建器 ───────────────────────────────── */
+
+.gm-inq-row-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 10px;
+	margin-top: 4px;
+	font-size: 11px;
+}
+
+.gm-inq-row-actions a,
+.gm-inq-linkbtn {
+	border: 0;
+	background: none;
+	padding: 0;
+	margin: 0;
+	color: var(--blue);
+	text-decoration: none;
+	cursor: pointer;
+	font: inherit;
+	font-size: 11px;
+	line-height: 1.6;
+}
+
+.gm-inq-linkbtn:hover,
+.gm-inq-row-actions a:hover {
+	text-decoration: underline;
+	color: #1f5a83;
+}
+
+.gm-inq-linkbtn.is-danger {
+	color: #b32d2e;
+}
+
+.gm-inq-shortcode {
+	cursor: pointer;
+	display: inline-block;
+	word-break: break-all;
+}
+
+.gm-inq-builder-table input[type="text"],
+.gm-inq-builder-table input[type="number"],
+.gm-inq-builder-table select {
+	width: 100%;
+	border: 1px solid #cbd5de;
+	border-radius: 4px;
+	padding: 6px 7px;
+	font-size: 12px;
+	background: #fff;
+	box-shadow: none;
+	min-height: 0;
+}
+
+.gm-inq-builder-table td {
+	padding: 8px 6px;
+}
+
+.gm-inq-builder-table .check {
+	margin: 0 0 4px;
+	font-size: 11px;
+}
+
+.gm-inq-order {
+	color: var(--muted);
+	font-size: 11px;
+	padding-top: 14px !important;
+}
+
+.gm-inq-field-details > td {
+	background: #f8fafb;
+	padding: 14px;
+}
+
+.gm-inq-field-details .grid {
+	gap: 10px;
+}
+
+/* ── 响应式 ─────────────────────────────────────────── */
+
+@media (max-width: 900px) {
+	.gm-inq {
+		padding: 14px;
+	}
+
+	.gm-inq .grid,
+	.gm-inq .stats {
+		grid-template-columns: 1fr;
+	}
+
+	.gm-inq .head {
+		display: block;
+	}
+}
