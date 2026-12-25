@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Professional Industrial Product Management
- * Plugin URI:        https://github.com/your-org/professional-industrial-product-manager
+ * Plugin URI:        https://github.com/ccssone/professional-industrial-product-manager
  * Description:       Professional Industrial Product Management: a WordPress plugin for industrial and manufacturing companies to manage products, certificates, applications, services, FAQ, homepage modules and inquiry forms. No dependency on WooCommerce, Elementor, SEO or multilingual plugins. / 专业工业产品管理插件：面向工业与制造企业的 WordPress 产品内容与官网运营管理插件（产品、认证、应用、服务、FAQ、首页模块、询盘表单）。不依赖 WooCommerce / Elementor / 任何 SEO 或多语言插件。
  * Version:           1.1.0
  * Requires at least: 6.5

@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Professional Industrial Product Management 1.1.0\n"
-"Report-Msgid-Bugs-To: https://github.com/your-org/professional-industrial-product-manager/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/ccssone/professional-industrial-product-manager/issues\n"
 "POT-Creation-Date: 2026-12-25T02:20:23+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
